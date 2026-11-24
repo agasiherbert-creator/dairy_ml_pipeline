@@ -45,7 +45,7 @@ CFG = dict(
 
 
 def prepare_milk_dataset():
-    base_data = "/data/hagasi_userdata/home_directory_overflow_02092025/adggEda"
+    base_data = "adggEda"
     with open(f"{base_data}/data/UpdatedAnimals.pkl", "rb") as f:
         animals = pickle.load(f)
     with open(f"{base_data}/data/Updatedfarms.pkl", "rb") as f:
@@ -69,12 +69,14 @@ def prepare_milk_dataset():
         "Urea", "HeartGirth", "BodyLength", "Weight", "estimated_weight",
         "Bodyscore", "LactNo", "TestDayNumber", "birthdate", "farmtype",
     ]
+
+   
     country_files = [
-        ("../Part1_15-testdayUganda-20260717_134641-P_v3.1.csv", 15),
-        ("../Part2_15-testdayUganda-20260717_134641-P_v3.1.csv", 15),
-        ("../12-testday-Ethiopia20260717_135213-P_v3.1.csv", 12),
-        ("../Part1_11-testdayKenya-20260717_133215-P_v3.1.csv", 11),
-        ("../Part2_11-testdayKenya-20260717_133215-P_v3.1.csv", 11),
+        ("Part1_15-testdayUganda-20260717_134641-P_v3.1.csv", 15),
+        ("Part2_15-testdayUganda-20260717_134641-P_v3.1.csv", 15),
+        ("12-testday-Ethiopia20260717_135213-P_v3.1.csv", 12),
+        ("Part1_11-testdayKenya-20260717_133215-P_v3.1.csv", 11),
+        ("Part2_11-testdayKenya-20260717_133215-P_v3.1.csv", 11),
     ]
     dfs = []
     for path, cid in country_files:
@@ -83,7 +85,7 @@ def prepare_milk_dataset():
         dfs.append(df)
 
     # Process Tanzania
-    tz = pd.read_csv("../testday_country_TZ.csv", low_memory=False)
+    tz = pd.read_csv("testday_country_TZ.csv", low_memory=False)
     tz["Calvdate"] = pd.to_datetime(tz["Calvdate"], format="%d/%m/%Y", errors="coerce")
     tz["milkdate"] = pd.to_datetime(tz["milkdate"], format="%d/%m/%Y", errors="coerce")
     tz["Days_In_Milk"] = (tz["milkdate"] - tz["Calvdate"]).dt.days
@@ -142,7 +144,7 @@ def prepare_milk_dataset():
     # Merge NDVI
     farm_data2 = farm_data.reset_index(drop=True)
     farm_data2["farm_id"] = farm_data2.index
-    ndvi = pd.read_parquet("/data/hagasi_userdata/NDVI/UpNDVI/farm_ndvi_timeseries.parquet")
+    ndvi = pd.read_parquet("NDVI/UpNDVI/farm_ndvi_timeseries.parquet")
     ndvi = ndvi[ndvi["ndvi"].notna()].copy()
     ndvi["date"] = pd.to_datetime(ndvi["date"], errors="coerce")
 
@@ -184,7 +186,7 @@ def prepare_milk_dataset():
 def main():
     dataframe = prepare_milk_dataset()
     experiments = {
-        "v5_ColorAll18Features_Milk20FeaturesOptimised": [
+        "v6Features_20MilkOptimised": [
             "TotalMilk", "animalid", "Lactation_week", "farmtype", "Country", "mainBreed",
             "breedComposition", "AgeinMonths", "Humidity", "Precipitation", "Temperature",
             "ndvi", "Water(ltrs)", "Concentrate mixes", "Tef straw",

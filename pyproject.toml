@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "dairy_ml_pipeline"
 version = "1.0.0"
-description = "Unified East African Dairy ML & Visualization Pipeline"
+description = "East African Dairy ML & Visualization Pipeline"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [

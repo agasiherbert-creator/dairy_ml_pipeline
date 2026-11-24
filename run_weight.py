@@ -52,7 +52,7 @@ CFG = dict(
 
 
 def prepare_weight_dataset():
-    base_data = "/data/hagasi_userdata/home_directory_overflow_02092025/adggEda"
+    base_data = "adggEda"
     with open(f"{base_data}/data/UpdatedAnimals.pkl", "rb") as f:
         animals = pickle.load(f)
     with open(f"{base_data}/data/Updatedfarms.pkl", "rb") as f:
@@ -160,11 +160,11 @@ def prepare_weight_dataset():
     )
 
     f_merged = full_merged[[
-        "countryId_x", "animalId", "sex", "mainBreed", "breedComposition", "farmType", "524",
+        "countryId_x", "animalId", "sex", "mainBreed", "breedComposition", "farmType", "524_x",
         "Concentrate mixes", "Tef straw", "Wheat bran/Furshika", "Wheatshort/Furshikelo",
         "Maize stover", "Wheat straw", "Maize Middling", "Humidity", "Precipitation",
         "SurfaceWetness", "Temperature", "WindDirection", "WindSpeed", "AgeinMonths", "ndvi", "137"
-    ]].rename(columns={"countryId_x": "Country", "524": "Water(ltrs)", "137": "Weight(cm)"})
+    ]].rename(columns={"countryId_x": "Country", "524_x": "Water(ltrs)", "137": "Weight(cm)"})
 
     f_merged = f_merged[f_merged["breedComposition"].notna()].drop_duplicates()
     w_model = f_merged[(f_merged["AgeinMonths"].notna()) & (f_merged["AgeinMonths"].between(0, 144))].copy()
@@ -180,7 +180,7 @@ def prepare_weight_dataset():
 def main():
     dataframe = prepare_weight_dataset()
     experiments = {
-        "v7Colorfixall_features20_Weightv2_NDVIoptimised": [
+        "v8Features20_WeightOptimised": [
             "Country", "animalId", "sex", "mainBreed", "breedComposition", "farmType",
             "Water(ltrs)", "Concentrate mixes", "Tef straw", "Wheat bran/Furshika",
             "Wheatshort/Furshikelo", "Maize stover", "Wheat straw",
