@@ -12,5 +12,7 @@ mlflow.db
 *.pkl
 *.parquet
 *.csv
+*.log
+*.log.
 data/
 plots/
