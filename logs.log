@@ -1,0 +1,2540 @@
+2026-11-19 09:55:33,346:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 09:55:33,346:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 09:55:33,346:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 09:55:33,346:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 10:04:48,600:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 10:04:48,600:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 10:04:48,600:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 10:04:48,600:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 10:21:55,216:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 10:21:55,216:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 10:21:55,216:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 10:21:55,216:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 10:28:09,154:WARNING:Parsing dates in DD/MM/YYYY format when dayfirst=False (the default) was specified. This may lead to inconsistently parsed dates! Specify a format to ensure consistent parsing.
+
+2026-11-19 10:28:09,734:WARNING:Parsing dates in DD/MM/YYYY format when dayfirst=False (the default) was specified. This may lead to inconsistently parsed dates! Specify a format to ensure consistent parsing.
+
+2026-11-19 10:30:49,513:INFO:PyCaret RegressionExperiment
+2026-11-19 10:30:49,513:INFO:Logging name: reg-default-name
+2026-11-19 10:30:49,514:INFO:ML Usecase: MLUsecase.REGRESSION
+2026-11-19 10:30:49,514:INFO:version 3.3.2
+2026-11-19 10:30:49,514:INFO:Initializing setup()
+2026-11-19 10:30:49,514:INFO:self.USI: 902e
+2026-11-19 10:30:49,514:INFO:self._variable_keys: {'exp_name_log', '_ml_usecase', 'gpu_param', 'y_train', 'fold_groups_param', 'seed', 'memory', 'pipeline', 'exp_id', 'logging_param', 'log_plots_param', 'gpu_n_jobs_param', 'X_train', '_available_plots', 'y_test', 'fold_shuffle_param', 'idx', 'USI', 'y', 'transform_target_param', 'target_param', 'html_param', 'X', 'fold_generator', 'X_test', 'data', 'n_jobs_param'}
+2026-11-19 10:30:49,514:INFO:Checking environment
+2026-11-19 10:30:49,514:INFO:python_version: 3.11.14
+2026-11-19 10:30:49,514:INFO:python_build: ('main', 'Jan 26 2026 23:48:32')
+2026-11-19 10:30:49,514:INFO:machine: x86_64
+2026-11-19 10:30:49,514:INFO:platform: Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41
+2026-11-19 10:30:49,514:INFO:Memory: svmem(total=270464045056, available=223841062912, percent=17.2, used=46622982144, free=199360024576, active=43838484480, inactive=22869651456, buffers=1448177664, cached=24952061952, shared=8818688, slab=2714218496)
+2026-11-19 10:30:49,515:INFO:Physical Core: 12
+2026-11-19 10:30:49,515:INFO:Logical Core: 24
+2026-11-19 10:30:49,515:INFO:Checking libraries
+2026-11-19 10:30:49,515:INFO:System:
+2026-11-19 10:30:49,515:INFO:    python: 3.11.14 | packaged by conda-forge | (main, Jan 26 2026, 23:48:32) [GCC 14.3.0]
+2026-11-19 10:30:49,515:INFO:executable: /data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/bin/python
+2026-11-19 10:30:49,515:INFO:   machine: Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41
+2026-11-19 10:30:49,515:INFO:PyCaret required dependencies:
+2026-11-19 10:30:49,516:WARNING:Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+
+2026-11-19 10:30:49,520:INFO:                 pip: 26.0
+2026-11-19 10:30:49,520:INFO:          setuptools: 80.10.2
+2026-11-19 10:30:49,520:INFO:             pycaret: 3.3.2
+2026-11-19 10:30:49,520:INFO:             IPython: 9.10.0
+2026-11-19 10:30:49,520:INFO:          ipywidgets: 8.1.8
+2026-11-19 10:30:49,520:INFO:                tqdm: 4.68.1
+2026-11-19 10:30:49,520:INFO:               numpy: 1.26.4
+2026-11-19 10:30:49,520:INFO:              pandas: 1.5.3
+2026-11-19 10:30:49,520:INFO:              jinja2: 3.1.6
+2026-11-19 10:30:49,520:INFO:               scipy: 1.11.4
+2026-11-19 10:30:49,520:INFO:              joblib: 1.3.2
+2026-11-19 10:30:49,520:INFO:             sklearn: 1.4.2
+2026-11-19 10:30:49,520:INFO:                pyod: 3.4.0
+2026-11-19 10:30:49,520:INFO:            imblearn: 0.14.2
+2026-11-19 10:30:49,520:INFO:   category_encoders: 2.7.0
+2026-11-19 10:30:49,520:INFO:            lightgbm: 4.6.0
+2026-11-19 10:30:49,521:INFO:               numba: 0.64.0
+2026-11-19 10:30:49,521:INFO:            requests: 2.32.5
+2026-11-19 10:30:49,521:INFO:          matplotlib: 3.7.5
+2026-11-19 10:30:49,521:INFO:          scikitplot: 0.3.7
+2026-11-19 10:30:49,521:INFO:         yellowbrick: 1.5
+2026-11-19 10:30:49,521:INFO:              plotly: 6.8.0
+2026-11-19 10:30:49,521:INFO:    plotly-resampler: Not installed
+2026-11-19 10:30:49,521:INFO:             kaleido: 0.2.1
+2026-11-19 10:30:49,521:INFO:           schemdraw: 0.15
+2026-11-19 10:30:49,521:INFO:         statsmodels: 0.14.6
+2026-11-19 10:30:49,521:INFO:              sktime: 0.26.0
+2026-11-19 10:30:49,521:INFO:               tbats: 1.1.3
+2026-11-19 10:30:49,521:INFO:            pmdarima: 2.0.4
+2026-11-19 10:30:49,521:INFO:              psutil: 7.2.2
+2026-11-19 10:30:49,521:INFO:          markupsafe: 3.0.3
+2026-11-19 10:30:49,521:INFO:             pickle5: Not installed
+2026-11-19 10:30:49,521:INFO:         cloudpickle: 3.1.2
+2026-11-19 10:30:49,521:INFO:         deprecation: 2.1.0
+2026-11-19 10:30:49,521:INFO:              xxhash: 3.7.0
+2026-11-19 10:30:49,521:INFO:           wurlitzer: 3.1.1
+2026-11-19 10:30:49,521:INFO:PyCaret optional dependencies:
+2026-11-19 10:30:49,544:INFO:                shap: 0.44.0
+2026-11-19 10:30:49,544:INFO:           interpret: 0.5.0
+2026-11-19 10:30:49,544:INFO:                umap: 0.5.12
+2026-11-19 10:30:49,544:INFO:     ydata_profiling: Not installed
+2026-11-19 10:30:49,544:INFO:  explainerdashboard: Not installed
+2026-11-19 10:30:49,544:INFO:             autoviz: Not installed
+2026-11-19 10:30:49,544:INFO:           fairlearn: Not installed
+2026-11-19 10:30:49,544:INFO:          deepchecks: Not installed
+2026-11-19 10:30:49,544:INFO:             xgboost: Not installed
+2026-11-19 10:30:49,544:INFO:            catboost: Not installed
+2026-11-19 10:30:49,544:INFO:              kmodes: Not installed
+2026-11-19 10:30:49,544:INFO:             mlxtend: Not installed
+2026-11-19 10:30:49,544:INFO:       statsforecast: Not installed
+2026-11-19 10:30:49,544:INFO:        tune_sklearn: Not installed
+2026-11-19 10:30:49,544:INFO:                 ray: Not installed
+2026-11-19 10:30:49,544:INFO:            hyperopt: Not installed
+2026-11-19 10:30:49,544:INFO:              optuna: 4.9.0
+2026-11-19 10:30:49,544:INFO:               skopt: Not installed
+2026-11-19 10:30:49,544:INFO:              mlflow: 3.15.1
+2026-11-19 10:30:49,544:INFO:              gradio: Not installed
+2026-11-19 10:30:49,544:INFO:             fastapi: 0.141.1
+2026-11-19 10:30:49,544:INFO:             uvicorn: 0.52.3
+2026-11-19 10:30:49,544:INFO:              m2cgen: Not installed
+2026-11-19 10:30:49,544:INFO:           evidently: Not installed
+2026-11-19 10:30:49,544:INFO:               fugue: Not installed
+2026-11-19 10:30:49,544:INFO:           streamlit: Not installed
+2026-11-19 10:30:49,544:INFO:             prophet: Not installed
+2026-11-19 10:30:49,544:INFO:None
+2026-11-19 10:30:49,544:INFO:Set up data.
+2026-11-19 10:30:49,796:INFO:Set up folding strategy.
+2026-11-19 10:30:49,845:INFO:Set up train/test split.
+2026-11-19 10:30:49,845:INFO:Set up data.
+2026-11-19 10:30:49,969:INFO:Set up index.
+2026-11-19 10:30:49,998:INFO:Assigning column types.
+2026-11-19 10:30:50,038:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2026-11-19 10:30:50,039:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-11-19 10:30:50,043:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-11-19 10:30:50,048:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 10:30:50,162:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 10:30:50,204:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 10:30:50,205:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:50,926:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:50,926:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-11-19 10:30:50,930:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-11-19 10:30:50,934:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,038:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,079:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,079:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,079:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,080:INFO:Engine successfully changes for model 'lasso' to 'sklearn'.
+2026-11-19 10:30:51,084:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,088:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,192:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,232:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,233:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,233:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,242:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,247:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,350:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,390:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,391:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,391:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,391:INFO:Engine successfully changes for model 'ridge' to 'sklearn'.
+2026-11-19 10:30:51,399:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,499:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,540:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,541:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,541:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,551:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,654:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,694:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,695:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,695:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,695:INFO:Engine successfully changes for model 'en' to 'sklearn'.
+2026-11-19 10:30:51,805:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,845:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 10:30:51,845:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,846:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:51,959:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 10:30:52,000:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 10:30:52,001:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:52,001:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:52,001:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2026-11-19 10:30:52,110:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 10:30:52,151:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:52,151:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:52,262:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 10:30:52,303:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:52,303:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:52,303:INFO:Engine successfully changes for model 'svm' to 'sklearn'.
+2026-11-19 10:30:52,456:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:52,456:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:52,604:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:52,604:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:52,608:INFO:Preparing preprocessing pipeline...
+2026-11-19 10:30:52,608:INFO:Set up simple imputation.
+2026-11-19 10:30:52,645:INFO:Set up encoding of categorical features.
+2026-11-19 10:30:52,651:INFO:Set up column name cleaning.
+2026-11-19 10:30:54,346:INFO:Finished creating preprocessing pipeline.
+2026-11-19 10:30:54,353:INFO:Pipeline: Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Lactation_week', 'AgeinMonths',
+                                             'Humidity', 'Precipitation',
+                                             'Temperature', 'ndvi',
+                                             'Water(ltrs)', 'Concentrate mixes',
+                                             'Tef straw', 'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'WindDirection',
+                                             'WindSpeed'],
+                                    trans...
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['farmtype', 'Country', 'mainBreed',
+                                             'breedComposition'],
+                                    transformer=OneHotEncoder(cols=['farmtype',
+                                                                    'Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames()))])
+2026-11-19 10:30:54,353:INFO:Creating final display dataframe.
+2026-11-19 10:30:55,724:INFO:Setup _display_container:                     Description             Value
+0                    Session id                42
+1                        Target         TotalMilk
+2                   Target type        Regression
+3           Original data shape      (369791, 22)
+4        Transformed data shape      (369791, 40)
+5   Transformed train set shape      (297072, 40)
+6    Transformed test set shape       (72719, 40)
+7               Ignore features                 1
+8              Numeric features                16
+9          Categorical features                 4
+10                   Preprocess              True
+11              Imputation type            simple
+12           Numeric imputation              mean
+13       Categorical imputation              mode
+14     Maximum one-hot encoding                25
+15              Encoding method              None
+16               Fold Generator        GroupKFold
+17                  Fold Number                 5
+18                     CPU Jobs                24
+19                      Use GPU             False
+20               Log Experiment             False
+21              Experiment Name  reg-default-name
+22                          USI              902e
+2026-11-19 10:30:55,883:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:55,883:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:56,034:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:56,034:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 10:30:56,035:INFO:setup() successfully completed in 6.52s...............
+2026-11-19 10:30:56,035:INFO:Initializing get_config()
+2026-11-19 10:30:56,035:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, variable=X_train_transformed)
+2026-11-19 10:30:56,186:INFO:Variable: X_train returned as         Lactation_week  farmtype_Small Scale Farm  ...  WindDirection  WindSpeed
+0                  0.0                        1.0  ...      91.099998       2.54
+1                  0.0                        1.0  ...     106.500000       1.81
+2                  0.0                        1.0  ...     124.099998       1.97
+3                 20.0                        1.0  ...     124.099998       1.97
+4                  0.0                        1.0  ...     106.500000       1.81
+...                ...                        ...  ...            ...        ...
+297067            30.0                        0.0  ...     171.300003       1.58
+297068            41.0                        0.0  ...     171.300003       1.58
+297069            45.0                        0.0  ...       9.500000       2.21
+297070            51.0                        1.0  ...       9.500000       2.21
+297071            51.0                        1.0  ...      66.599998       1.60
+
+[297072 rows x 39 columns]
+2026-11-19 10:30:56,186:INFO:get_config() successfully completed......................................
+2026-11-19 10:30:56,186:INFO:Initializing get_config()
+2026-11-19 10:30:56,186:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, variable=y_train_transformed)
+2026-11-19 10:30:56,276:INFO:Variable: y_train returned as 0          9.0
+1         10.0
+2         11.0
+3          9.0
+4          9.5
+          ... 
+297067     8.5
+297068     7.0
+297069     2.0
+297070     4.0
+297071    20.0
+Name: TotalMilk, Length: 297072, dtype: float32
+2026-11-19 10:30:56,276:INFO:get_config() successfully completed......................................
+2026-11-19 10:30:56,276:INFO:Initializing get_config()
+2026-11-19 10:30:56,276:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, variable=fold_groups_param)
+2026-11-19 10:30:56,277:INFO:Variable: fold_ returned as 0           35941
+1            2627
+2           11053
+3           11107
+4            2756
+           ...   
+297067    1019221
+297068    1019227
+297069     980866
+297070     989048
+297071     968605
+Name: animalid, Length: 297072, dtype: category
+Categories (33254, object): ['10', '1000064', '1000124', '1000126', ..., '999840', '999868',
+                             '999967', '999968']
+2026-11-19 10:30:56,277:INFO:get_config() successfully completed......................................
+2026-11-19 10:34:38,381:WARNING:optuna.visualization.matplotlib._optimization_history.plot_optimization_history is experimental (supported from v2.2.0). The interface can change in the future.
+
+2026-11-19 10:34:38,674:WARNING:optuna.visualization.matplotlib._param_importances.plot_param_importances is experimental (supported from v2.2.0). The interface can change in the future.
+
+2026-11-19 10:34:39,101:INFO:Initializing create_model()
+2026-11-19 10:34:39,101:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, estimator=rf, fold=None, round=4, cross_validation=True, predict=True, fit_kwargs=None, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={'n_jobs': 24, 'n_estimators': 300, 'max_depth': 28, 'min_samples_leaf': 3, 'max_features': 0.5342068766040429, 'max_samples': 0.5723285766469594})
+2026-11-19 10:34:39,101:INFO:Checking exceptions
+2026-11-19 10:34:39,104:INFO:Importing libraries
+2026-11-19 10:34:39,104:INFO:Copying training dataset
+2026-11-19 10:34:39,205:INFO:Defining folds
+2026-11-19 10:34:39,205:INFO:Declaring metric variables
+2026-11-19 10:34:39,205:INFO:Importing untrained model
+2026-11-19 10:34:39,206:INFO:Random Forest Regressor Imported successfully
+2026-11-19 10:34:39,206:INFO:Starting cross validation
+2026-11-19 10:34:39,215:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 10:34:42,774:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 10:34:42,779:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 10:34:42,780:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 10:34:42,799:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 10:34:42,803:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 10:35:55,402:INFO:Calculating mean and std
+2026-11-19 10:35:55,403:INFO:Creating metrics dataframe
+2026-11-19 10:35:55,406:INFO:Finalizing model
+2026-11-19 10:36:14,024:INFO:Uploading results into container
+2026-11-19 10:36:14,025:INFO:Uploading model into container now
+2026-11-19 10:36:14,034:INFO:_master_model_container: 1
+2026-11-19 10:36:14,034:INFO:_display_container: 2
+2026-11-19 10:36:14,035:INFO:RandomForestRegressor(max_depth=28, max_features=0.5342068766040429,
+                      max_samples=0.5723285766469594, min_samples_leaf=3,
+                      n_estimators=300, n_jobs=24, random_state=42)
+2026-11-19 10:36:14,035:INFO:create_model() successfully completed......................................
+2026-11-19 10:36:15,236:INFO:Initializing predict_model()
+2026-11-19 10:36:15,236:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, estimator=RandomForestRegressor(max_depth=28, max_features=0.5342068766040429,
+                      max_samples=0.5723285766469594, min_samples_leaf=3,
+                      n_estimators=300, n_jobs=24, random_state=42), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x7f84ac41c220>)
+2026-11-19 10:36:15,236:INFO:Checking exceptions
+2026-11-19 10:36:15,236:INFO:Preloading libraries
+2026-11-19 10:36:15,781:WARNING:'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+
+2026-11-19 10:36:16,211:INFO:Initializing plot_model()
+2026-11-19 10:36:16,211:INFO:plot_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, estimator=RandomForestRegressor(max_depth=28, max_features=0.5342068766040429,
+                      max_samples=0.5723285766469594, min_samples_leaf=3,
+                      n_estimators=300, n_jobs=24, random_state=42), plot=feature, scale=1, save=True, fold=None, fit_kwargs=None, plot_kwargs={}, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2026-11-19 10:36:16,211:INFO:Checking exceptions
+2026-11-19 10:36:16,295:INFO:Preloading libraries
+2026-11-19 10:36:17,715:INFO:Copying training dataset
+2026-11-19 10:36:17,715:INFO:Plot type: feature
+2026-11-19 10:36:17,717:WARNING:No coef_ found. Trying feature_importances_
+2026-11-19 10:36:17,940:INFO:Saving 'Feature Importance.png'
+2026-11-19 10:36:18,111:INFO:Visual Rendered Successfully
+2026-11-19 10:36:18,462:INFO:plot_model() successfully completed......................................
+2026-11-19 10:36:18,509:INFO:Initializing plot_model()
+2026-11-19 10:36:18,509:INFO:plot_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, estimator=RandomForestRegressor(max_depth=28, max_features=0.5342068766040429,
+                      max_samples=0.5723285766469594, min_samples_leaf=3,
+                      n_estimators=300, n_jobs=24, random_state=42), plot=residuals, scale=1, save=True, fold=None, fit_kwargs=None, plot_kwargs={'train_color': '#463480', 'test_color': '#9bd93c', 'line_color': '#21918c', 'train_alpha': 0.5, 'test_alpha': 0.5}, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2026-11-19 10:36:18,509:INFO:Checking exceptions
+2026-11-19 10:36:18,616:INFO:Preloading libraries
+2026-11-19 10:36:19,949:INFO:Copying training dataset
+2026-11-19 10:36:19,950:INFO:Plot type: residuals
+2026-11-19 10:36:20,350:INFO:Fitting Model
+2026-11-19 10:36:20,350:WARNING:X does not have valid feature names, but RandomForestRegressor was fitted with feature names
+
+2026-11-19 10:36:23,041:INFO:Scoring test/hold-out set
+2026-11-19 10:36:23,920:INFO:Saving 'Residuals.png'
+2026-11-19 10:36:29,230:INFO:Visual Rendered Successfully
+2026-11-19 10:36:29,585:INFO:plot_model() successfully completed......................................
+2026-11-19 10:36:29,592:INFO:Initializing plot_model()
+2026-11-19 10:36:29,592:INFO:plot_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, estimator=RandomForestRegressor(max_depth=28, max_features=0.5342068766040429,
+                      max_samples=0.5723285766469594, min_samples_leaf=3,
+                      n_estimators=300, n_jobs=24, random_state=42), plot=error, scale=1, save=True, fold=None, fit_kwargs=None, plot_kwargs={'point_color': '#21918c', 'line_color': '#463480'}, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2026-11-19 10:36:29,592:INFO:Checking exceptions
+2026-11-19 10:36:29,694:INFO:Preloading libraries
+2026-11-19 10:36:30,604:INFO:Copying training dataset
+2026-11-19 10:36:30,604:INFO:Plot type: error
+2026-11-19 10:36:30,954:INFO:Fitting Model
+2026-11-19 10:36:30,954:WARNING:X does not have valid feature names, but RandomForestRegressor was fitted with feature names
+
+2026-11-19 10:36:30,954:INFO:Scoring test/hold-out set
+2026-11-19 10:36:31,802:INFO:Saving 'Prediction Error.png'
+2026-11-19 10:36:32,895:INFO:Visual Rendered Successfully
+2026-11-19 10:36:33,205:INFO:plot_model() successfully completed......................................
+2026-11-19 10:36:33,211:INFO:Initializing get_config()
+2026-11-19 10:36:33,211:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, variable=X_test_transformed)
+2026-11-19 10:36:33,291:INFO:Variable: X_test returned as         Lactation_week  farmtype_Small Scale Farm  ...  WindDirection  WindSpeed
+297072             0.0                        1.0  ...      59.900002       1.72
+297073             1.0                        1.0  ...      59.900002       1.72
+297074             2.0                        1.0  ...      59.900002       1.72
+297075            17.0                        1.0  ...     124.099998       1.97
+297076            19.0                        1.0  ...     124.099998       1.97
+...                ...                        ...  ...            ...        ...
+369786            22.0                        1.0  ...      66.599998       1.60
+369787            23.0                        1.0  ...      66.599998       1.60
+369788            47.0                        0.0  ...     171.300003       1.58
+369789            42.0                        1.0  ...       9.500000       2.21
+369790            48.0                        1.0  ...      66.599998       1.60
+
+[72719 rows x 39 columns]
+2026-11-19 10:36:33,291:INFO:get_config() successfully completed......................................
+2026-11-19 10:36:33,291:INFO:Initializing get_config()
+2026-11-19 10:36:33,291:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, variable=y_test_transformed)
+2026-11-19 10:36:33,331:INFO:Variable: y_test returned as 297072    12.0
+297073    12.0
+297074    12.0
+297075     7.0
+297076     9.0
+          ... 
+369786    11.5
+369787    18.0
+369788     3.0
+369789     4.5
+369790    10.8
+Name: TotalMilk, Length: 72719, dtype: float32
+2026-11-19 10:36:33,331:INFO:get_config() successfully completed......................................
+2026-11-19 11:42:58,474:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 11:42:58,474:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 11:42:58,474:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 11:42:58,474:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 11:43:09,262:WARNING:Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+
+2026-11-19 12:19:52,933:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:19:52,934:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:19:52,934:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:19:52,934:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:20:02,967:WARNING:Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+
+2026-11-19 12:23:34,231:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:23:34,231:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:23:34,231:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:23:34,231:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:23:44,303:WARNING:Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+
+2026-11-19 12:32:54,492:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:32:54,492:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:32:54,492:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:32:54,492:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:33:04,444:WARNING:Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+
+2026-11-19 12:33:46,441:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:33:46,442:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:33:46,442:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:33:46,442:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:33:56,205:WARNING:Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+
+2026-11-19 12:39:49,898:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:39:49,898:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:39:49,898:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:39:49,898:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:40:00,024:WARNING:Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+
+2026-11-19 12:48:27,230:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:48:27,231:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:48:27,231:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:48:27,231:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:48:37,391:WARNING:Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+
+2026-11-19 12:56:14,992:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:56:14,992:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:56:14,992:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:56:14,992:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 12:56:25,094:WARNING:Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+
+2026-11-19 13:05:10,660:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 13:05:10,660:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 13:05:10,660:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 13:05:10,660:WARNING:
+'cuml' is a soft dependency and not included in the pycaret installation. Please run: `pip install cuml` to install.
+2026-11-19 13:05:20,671:WARNING:Neither gdal.UseExceptions() nor gdal.DontUseExceptions() has been explicitly called. In GDAL 4.0, exceptions will be enabled by default.
+
+2026-11-19 13:12:02,855:INFO:PyCaret RegressionExperiment
+2026-11-19 13:12:02,855:INFO:Logging name: reg-default-name
+2026-11-19 13:12:02,855:INFO:ML Usecase: MLUsecase.REGRESSION
+2026-11-19 13:12:02,855:INFO:version 3.3.2
+2026-11-19 13:12:02,855:INFO:Initializing setup()
+2026-11-19 13:12:02,855:INFO:self.USI: d249
+2026-11-19 13:12:02,855:INFO:self._variable_keys: {'data', '_ml_usecase', '_available_plots', 'y', 'target_param', 'exp_id', 'seed', 'X_test', 'transform_target_param', 'X_train', 'y_test', 'y_train', 'fold_groups_param', 'logging_param', 'idx', 'log_plots_param', 'pipeline', 'n_jobs_param', 'gpu_n_jobs_param', 'X', 'fold_shuffle_param', 'html_param', 'fold_generator', 'exp_name_log', 'memory', 'USI', 'gpu_param'}
+2026-11-19 13:12:02,855:INFO:Checking environment
+2026-11-19 13:12:02,855:INFO:python_version: 3.11.14
+2026-11-19 13:12:02,855:INFO:python_build: ('main', 'Jan 26 2026 23:48:32')
+2026-11-19 13:12:02,855:INFO:machine: x86_64
+2026-11-19 13:12:02,855:INFO:platform: Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41
+2026-11-19 13:12:02,855:INFO:Memory: svmem(total=270464045056, available=187039850496, percent=30.8, used=83424194560, free=161510989824, active=80863866880, inactive=23464902656, buffers=1536557056, cached=26202349568, shared=299851776, slab=2748059648)
+2026-11-19 13:12:02,856:INFO:Physical Core: 12
+2026-11-19 13:12:02,856:INFO:Logical Core: 24
+2026-11-19 13:12:02,856:INFO:Checking libraries
+2026-11-19 13:12:02,856:INFO:System:
+2026-11-19 13:12:02,856:INFO:    python: 3.11.14 | packaged by conda-forge | (main, Jan 26 2026, 23:48:32) [GCC 14.3.0]
+2026-11-19 13:12:02,856:INFO:executable: /data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/bin/python
+2026-11-19 13:12:02,856:INFO:   machine: Linux-6.12.113+deb13-amd64-x86_64-with-glibc2.41
+2026-11-19 13:12:02,856:INFO:PyCaret required dependencies:
+2026-11-19 13:12:02,857:WARNING:Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+
+2026-11-19 13:12:02,860:INFO:                 pip: 26.0
+2026-11-19 13:12:02,860:INFO:          setuptools: 80.10.2
+2026-11-19 13:12:02,860:INFO:             pycaret: 3.3.2
+2026-11-19 13:12:02,860:INFO:             IPython: 9.10.0
+2026-11-19 13:12:02,860:INFO:          ipywidgets: 8.1.8
+2026-11-19 13:12:02,860:INFO:                tqdm: 4.68.1
+2026-11-19 13:12:02,860:INFO:               numpy: 1.26.4
+2026-11-19 13:12:02,860:INFO:              pandas: 1.5.3
+2026-11-19 13:12:02,860:INFO:              jinja2: 3.1.6
+2026-11-19 13:12:02,860:INFO:               scipy: 1.11.4
+2026-11-19 13:12:02,860:INFO:              joblib: 1.3.2
+2026-11-19 13:12:02,861:INFO:             sklearn: 1.4.2
+2026-11-19 13:12:02,861:INFO:                pyod: 3.4.0
+2026-11-19 13:12:02,861:INFO:            imblearn: 0.14.2
+2026-11-19 13:12:02,861:INFO:   category_encoders: 2.7.0
+2026-11-19 13:12:02,861:INFO:            lightgbm: 4.6.0
+2026-11-19 13:12:02,861:INFO:               numba: 0.64.0
+2026-11-19 13:12:02,861:INFO:            requests: 2.32.5
+2026-11-19 13:12:02,861:INFO:          matplotlib: 3.7.5
+2026-11-19 13:12:02,861:INFO:          scikitplot: 0.3.7
+2026-11-19 13:12:02,861:INFO:         yellowbrick: 1.5
+2026-11-19 13:12:02,861:INFO:              plotly: 6.8.0
+2026-11-19 13:12:02,861:INFO:    plotly-resampler: Not installed
+2026-11-19 13:12:02,861:INFO:             kaleido: 0.2.1
+2026-11-19 13:12:02,861:INFO:           schemdraw: 0.15
+2026-11-19 13:12:02,861:INFO:         statsmodels: 0.14.6
+2026-11-19 13:12:02,861:INFO:              sktime: 0.26.0
+2026-11-19 13:12:02,861:INFO:               tbats: 1.1.3
+2026-11-19 13:12:02,861:INFO:            pmdarima: 2.0.4
+2026-11-19 13:12:02,861:INFO:              psutil: 7.2.2
+2026-11-19 13:12:02,861:INFO:          markupsafe: 3.0.3
+2026-11-19 13:12:02,861:INFO:             pickle5: Not installed
+2026-11-19 13:12:02,861:INFO:         cloudpickle: 3.1.2
+2026-11-19 13:12:02,861:INFO:         deprecation: 2.1.0
+2026-11-19 13:12:02,861:INFO:              xxhash: 3.7.0
+2026-11-19 13:12:02,861:INFO:           wurlitzer: 3.1.1
+2026-11-19 13:12:02,861:INFO:PyCaret optional dependencies:
+2026-11-19 13:12:02,881:INFO:                shap: 0.44.0
+2026-11-19 13:12:02,881:INFO:           interpret: 0.5.0
+2026-11-19 13:12:02,881:INFO:                umap: 0.5.12
+2026-11-19 13:12:02,881:INFO:     ydata_profiling: Not installed
+2026-11-19 13:12:02,881:INFO:  explainerdashboard: Not installed
+2026-11-19 13:12:02,881:INFO:             autoviz: Not installed
+2026-11-19 13:12:02,881:INFO:           fairlearn: Not installed
+2026-11-19 13:12:02,881:INFO:          deepchecks: Not installed
+2026-11-19 13:12:02,881:INFO:             xgboost: Not installed
+2026-11-19 13:12:02,881:INFO:            catboost: Not installed
+2026-11-19 13:12:02,881:INFO:              kmodes: Not installed
+2026-11-19 13:12:02,881:INFO:             mlxtend: Not installed
+2026-11-19 13:12:02,881:INFO:       statsforecast: Not installed
+2026-11-19 13:12:02,881:INFO:        tune_sklearn: Not installed
+2026-11-19 13:12:02,881:INFO:                 ray: Not installed
+2026-11-19 13:12:02,882:INFO:            hyperopt: Not installed
+2026-11-19 13:12:02,882:INFO:              optuna: 4.9.0
+2026-11-19 13:12:02,882:INFO:               skopt: Not installed
+2026-11-19 13:12:02,882:INFO:              mlflow: 3.15.1
+2026-11-19 13:12:02,882:INFO:              gradio: Not installed
+2026-11-19 13:12:02,882:INFO:             fastapi: 0.141.1
+2026-11-19 13:12:02,882:INFO:             uvicorn: 0.52.3
+2026-11-19 13:12:02,882:INFO:              m2cgen: Not installed
+2026-11-19 13:12:02,882:INFO:           evidently: Not installed
+2026-11-19 13:12:02,882:INFO:               fugue: Not installed
+2026-11-19 13:12:02,882:INFO:           streamlit: Not installed
+2026-11-19 13:12:02,882:INFO:             prophet: Not installed
+2026-11-19 13:12:02,882:INFO:None
+2026-11-19 13:12:02,882:INFO:Set up data.
+2026-11-19 13:12:03,048:INFO:Set up folding strategy.
+2026-11-19 13:12:03,091:INFO:Set up train/test split.
+2026-11-19 13:12:03,091:INFO:Set up data.
+2026-11-19 13:12:03,162:INFO:Set up index.
+2026-11-19 13:12:03,178:INFO:Assigning column types.
+2026-11-19 13:12:03,244:INFO:Engine successfully changes for model 'lr' to 'sklearn'.
+2026-11-19 13:12:03,244:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-11-19 13:12:03,248:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-11-19 13:12:03,256:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 13:12:03,388:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 13:12:03,431:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 13:12:03,431:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:03,841:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:03,842:INFO:Engine for model 'lasso' has not been set explicitly, hence returning None.
+2026-11-19 13:12:03,846:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-11-19 13:12:03,850:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 13:12:03,976:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,018:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,019:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:04,019:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:04,019:INFO:Engine successfully changes for model 'lasso' to 'sklearn'.
+2026-11-19 13:12:04,024:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,028:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,150:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,190:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,190:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:04,190:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:04,195:INFO:Engine for model 'ridge' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,199:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,321:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,363:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,364:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:04,364:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:04,364:INFO:Engine successfully changes for model 'ridge' to 'sklearn'.
+2026-11-19 13:12:04,373:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,498:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,541:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,541:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:04,541:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:04,550:INFO:Engine for model 'en' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,670:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,711:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,712:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:04,712:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:04,712:INFO:Engine successfully changes for model 'en' to 'sklearn'.
+2026-11-19 13:12:04,843:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,886:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 13:12:04,887:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:04,887:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:05,025:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 13:12:05,068:INFO:Engine for model 'knn' has not been set explicitly, hence returning None.
+2026-11-19 13:12:05,069:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:05,069:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:05,070:INFO:Engine successfully changes for model 'knn' to 'sklearn'.
+2026-11-19 13:12:05,209:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 13:12:05,251:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:05,252:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:05,379:INFO:Engine for model 'svm' has not been set explicitly, hence returning None.
+2026-11-19 13:12:05,421:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:05,421:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:05,422:INFO:Engine successfully changes for model 'svm' to 'sklearn'.
+2026-11-19 13:12:05,600:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:05,600:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:05,770:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:05,770:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:05,772:INFO:Preparing preprocessing pipeline...
+2026-11-19 13:12:05,772:INFO:Set up simple imputation.
+2026-11-19 13:12:05,827:INFO:Set up encoding of categorical features.
+2026-11-19 13:12:05,837:INFO:Set up column name cleaning.
+2026-11-19 13:12:07,690:INFO:Finished creating preprocessing pipeline.
+2026-11-19 13:12:07,696:INFO:Pipeline: Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['sex', 'Water(ltrs)',
+                                             'Concentrate mixes', 'Tef straw',
+                                             'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'Humidity',
+                                             'Precipitation', 'Temperature',
+                                             'AgeinMonths', 'ndvi',
+                                             'WindDirection', 'WindSpeed'],
+                                    transformer=Simp...
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['Country', 'mainBreed',
+                                             'breedComposition', 'farmType'],
+                                    transformer=OneHotEncoder(cols=['Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition',
+                                                                    'farmType'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames()))])
+2026-11-19 13:12:07,696:INFO:Creating final display dataframe.
+2026-11-19 13:12:09,224:INFO:Setup _display_container:                     Description             Value
+0                    Session id                42
+1                        Target        Weight(cm)
+2                   Target type        Regression
+3           Original data shape      (378152, 22)
+4        Transformed data shape      (378152, 39)
+5   Transformed train set shape      (301858, 39)
+6    Transformed test set shape       (76294, 39)
+7               Ignore features                 1
+8              Numeric features                16
+9          Categorical features                 4
+10                   Preprocess              True
+11              Imputation type            simple
+12           Numeric imputation              mean
+13       Categorical imputation              mode
+14     Maximum one-hot encoding                25
+15              Encoding method              None
+16               Fold Generator        GroupKFold
+17                  Fold Number                 5
+18                     CPU Jobs                24
+19                      Use GPU             False
+20               Log Experiment             False
+21              Experiment Name  reg-default-name
+22                          USI              d249
+2026-11-19 13:12:09,405:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:09,406:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:09,578:WARNING:
+'xgboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install xgboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:09,578:WARNING:
+'catboost' is a soft dependency and not included in the pycaret installation. Please run: `pip install catboost` to install.
+Alternately, you can install this by running `pip install pycaret[models]`
+2026-11-19 13:12:09,579:INFO:setup() successfully completed in 6.73s...............
+2026-11-19 13:12:09,579:INFO:Initializing get_config()
+2026-11-19 13:12:09,579:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, variable=X_train_transformed)
+2026-11-19 13:12:09,744:INFO:Variable: X_train returned as         Country_Ethiopia  Country_Tanzania  ...  WindDirection  WindSpeed
+0                    1.0               0.0  ...     121.500000       1.32
+1                    0.0               1.0  ...      91.099998       2.54
+2                    0.0               1.0  ...     124.099998       1.97
+3                    0.0               1.0  ...     107.099998       1.25
+4                    0.0               1.0  ...     107.099998       1.25
+...                  ...               ...  ...            ...        ...
+301853               0.0               1.0  ...     112.099998       1.95
+301854               0.0               1.0  ...      54.700001       0.80
+301855               0.0               1.0  ...     112.099998       1.95
+301856               0.0               1.0  ...     112.099998       1.95
+301857               0.0               1.0  ...     112.099998       1.95
+
+[301858 rows x 38 columns]
+2026-11-19 13:12:09,744:INFO:get_config() successfully completed......................................
+2026-11-19 13:12:09,744:INFO:Initializing get_config()
+2026-11-19 13:12:09,744:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, variable=y_train_transformed)
+2026-11-19 13:12:09,875:INFO:Variable: y_train returned as 0         163.0
+1         169.0
+2         181.0
+3         177.0
+4         173.0
+          ...  
+301853    158.0
+301854    177.0
+301855    159.0
+301856    158.0
+301857    158.0
+Name: Weight(cm), Length: 301858, dtype: float32
+2026-11-19 13:12:09,876:INFO:get_config() successfully completed......................................
+2026-11-19 13:12:09,876:INFO:Initializing get_config()
+2026-11-19 13:12:09,876:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, variable=fold_groups_param)
+2026-11-19 13:12:09,876:INFO:Variable: fold_ returned as 0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32
+2026-11-19 13:12:09,877:INFO:get_config() successfully completed......................................
+2026-11-19 13:12:09,879:INFO:Initializing compare_models()
+2026-11-19 13:12:09,879:INFO:compare_models(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, include=None, exclude=None, fold=None, round=4, cross_validation=True, sort=R2, n_select=8, budget_time=None, turbo=True, errors=ignore, fit_kwargs=None, groups=None, experiment_custom_tags=None, probability_threshold=None, verbose=True, parallel=None, caller_params={'self': <pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, 'include': None, 'exclude': None, 'fold': None, 'round': 4, 'cross_validation': True, 'sort': 'R2', 'n_select': 8, 'budget_time': None, 'turbo': True, 'errors': 'ignore', 'fit_kwargs': None, 'groups': None, 'experiment_custom_tags': None, 'engine': None, 'verbose': True, 'parallel': None, '__class__': <class 'pycaret.regression.oop.RegressionExperiment'>})
+2026-11-19 13:12:09,879:INFO:Checking exceptions
+2026-11-19 13:12:09,921:INFO:Preparing display monitor
+2026-11-19 13:12:09,925:INFO:Initializing Linear Regression
+2026-11-19 13:12:09,925:INFO:Total runtime is 1.5894571940104167e-06 minutes
+2026-11-19 13:12:09,925:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:12:09,926:INFO:Initializing create_model()
+2026-11-19 13:12:09,926:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=lr, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:12:09,926:INFO:Checking exceptions
+2026-11-19 13:12:09,926:INFO:Importing libraries
+2026-11-19 13:12:09,926:INFO:Copying training dataset
+2026-11-19 13:12:10,029:INFO:Defining folds
+2026-11-19 13:12:10,030:INFO:Declaring metric variables
+2026-11-19 13:12:10,030:INFO:Importing untrained model
+2026-11-19 13:12:10,030:INFO:Linear Regression Imported successfully
+2026-11-19 13:12:10,030:INFO:Starting cross validation
+2026-11-19 13:12:10,035:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:12:12,817:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:12,821:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:12,825:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:12,827:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:12,886:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:14,952:INFO:Calculating mean and std
+2026-11-19 13:12:14,953:INFO:Creating metrics dataframe
+2026-11-19 13:12:14,957:INFO:Uploading results into container
+2026-11-19 13:12:14,957:INFO:Uploading model into container now
+2026-11-19 13:12:14,958:INFO:_master_model_container: 1
+2026-11-19 13:12:14,958:INFO:_display_container: 2
+2026-11-19 13:12:14,958:INFO:LinearRegression(n_jobs=24)
+2026-11-19 13:12:14,958:INFO:create_model() successfully completed......................................
+2026-11-19 13:12:15,182:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:12:15,182:INFO:Creating metrics dataframe
+2026-11-19 13:12:15,186:INFO:Initializing Lasso Regression
+2026-11-19 13:12:15,186:INFO:Total runtime is 0.08768450021743775 minutes
+2026-11-19 13:12:15,186:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:12:15,187:INFO:Initializing create_model()
+2026-11-19 13:12:15,187:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=lasso, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:12:15,187:INFO:Checking exceptions
+2026-11-19 13:12:15,187:INFO:Importing libraries
+2026-11-19 13:12:15,187:INFO:Copying training dataset
+2026-11-19 13:12:15,310:INFO:Defining folds
+2026-11-19 13:12:15,310:INFO:Declaring metric variables
+2026-11-19 13:12:15,310:INFO:Importing untrained model
+2026-11-19 13:12:15,311:INFO:Lasso Regression Imported successfully
+2026-11-19 13:12:15,311:INFO:Starting cross validation
+2026-11-19 13:12:15,312:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:12:16,896:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:16,950:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:16,988:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:17,007:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:17,035:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:19,037:INFO:Calculating mean and std
+2026-11-19 13:12:19,037:INFO:Creating metrics dataframe
+2026-11-19 13:12:19,040:INFO:Uploading results into container
+2026-11-19 13:12:19,040:INFO:Uploading model into container now
+2026-11-19 13:12:19,041:INFO:_master_model_container: 2
+2026-11-19 13:12:19,041:INFO:_display_container: 2
+2026-11-19 13:12:19,041:INFO:Lasso(random_state=42)
+2026-11-19 13:12:19,041:INFO:create_model() successfully completed......................................
+2026-11-19 13:12:19,182:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:12:19,182:INFO:Creating metrics dataframe
+2026-11-19 13:12:19,186:INFO:Initializing Ridge Regression
+2026-11-19 13:12:19,186:INFO:Total runtime is 0.1543577750523885 minutes
+2026-11-19 13:12:19,186:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:12:19,187:INFO:Initializing create_model()
+2026-11-19 13:12:19,187:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=ridge, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:12:19,187:INFO:Checking exceptions
+2026-11-19 13:12:19,187:INFO:Importing libraries
+2026-11-19 13:12:19,187:INFO:Copying training dataset
+2026-11-19 13:12:19,291:INFO:Defining folds
+2026-11-19 13:12:19,292:INFO:Declaring metric variables
+2026-11-19 13:12:19,292:INFO:Importing untrained model
+2026-11-19 13:12:19,292:INFO:Ridge Regression Imported successfully
+2026-11-19 13:12:19,292:INFO:Starting cross validation
+2026-11-19 13:12:19,293:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:12:20,865:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:20,895:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:20,981:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:20,983:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:21,007:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:22,798:INFO:Calculating mean and std
+2026-11-19 13:12:22,798:INFO:Creating metrics dataframe
+2026-11-19 13:12:22,801:INFO:Uploading results into container
+2026-11-19 13:12:22,802:INFO:Uploading model into container now
+2026-11-19 13:12:22,802:INFO:_master_model_container: 3
+2026-11-19 13:12:22,802:INFO:_display_container: 2
+2026-11-19 13:12:22,802:INFO:Ridge(random_state=42)
+2026-11-19 13:12:22,802:INFO:create_model() successfully completed......................................
+2026-11-19 13:12:22,951:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:12:22,951:INFO:Creating metrics dataframe
+2026-11-19 13:12:22,955:INFO:Initializing Elastic Net
+2026-11-19 13:12:22,955:INFO:Total runtime is 0.2171700080235799 minutes
+2026-11-19 13:12:22,955:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:12:22,956:INFO:Initializing create_model()
+2026-11-19 13:12:22,956:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=en, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:12:22,956:INFO:Checking exceptions
+2026-11-19 13:12:22,956:INFO:Importing libraries
+2026-11-19 13:12:22,956:INFO:Copying training dataset
+2026-11-19 13:12:23,062:INFO:Defining folds
+2026-11-19 13:12:23,062:INFO:Declaring metric variables
+2026-11-19 13:12:23,062:INFO:Importing untrained model
+2026-11-19 13:12:23,062:INFO:Elastic Net Imported successfully
+2026-11-19 13:12:23,062:INFO:Starting cross validation
+2026-11-19 13:12:23,063:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:12:24,684:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:24,717:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:24,733:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:24,755:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:24,892:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:26,833:INFO:Calculating mean and std
+2026-11-19 13:12:26,834:INFO:Creating metrics dataframe
+2026-11-19 13:12:26,837:INFO:Uploading results into container
+2026-11-19 13:12:26,837:INFO:Uploading model into container now
+2026-11-19 13:12:26,838:INFO:_master_model_container: 4
+2026-11-19 13:12:26,838:INFO:_display_container: 2
+2026-11-19 13:12:26,838:INFO:ElasticNet(random_state=42)
+2026-11-19 13:12:26,838:INFO:create_model() successfully completed......................................
+2026-11-19 13:12:26,989:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:12:26,989:INFO:Creating metrics dataframe
+2026-11-19 13:12:26,993:INFO:Initializing Least Angle Regression
+2026-11-19 13:12:26,993:INFO:Total runtime is 0.28448003927866616 minutes
+2026-11-19 13:12:26,994:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:12:26,994:INFO:Initializing create_model()
+2026-11-19 13:12:26,994:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=lar, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:12:26,994:INFO:Checking exceptions
+2026-11-19 13:12:26,994:INFO:Importing libraries
+2026-11-19 13:12:26,994:INFO:Copying training dataset
+2026-11-19 13:12:27,103:INFO:Defining folds
+2026-11-19 13:12:27,103:INFO:Declaring metric variables
+2026-11-19 13:12:27,104:INFO:Importing untrained model
+2026-11-19 13:12:27,104:INFO:Least Angle Regression Imported successfully
+2026-11-19 13:12:27,104:INFO:Starting cross validation
+2026-11-19 13:12:27,105:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:12:28,727:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:28,774:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:28,783:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:28,827:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:12:30,535:INFO:Calculating mean and std
+2026-11-19 13:12:30,536:INFO:Creating metrics dataframe
+2026-11-19 13:12:30,539:INFO:Uploading results into container
+2026-11-19 13:12:30,540:INFO:Uploading model into container now
+2026-11-19 13:12:30,540:INFO:_master_model_container: 5
+2026-11-19 13:12:30,540:INFO:_display_container: 2
+2026-11-19 13:12:30,541:INFO:Lars(random_state=42)
+2026-11-19 13:12:30,541:INFO:create_model() successfully completed......................................
+2026-11-19 13:12:30,708:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:12:30,708:INFO:Creating metrics dataframe
+2026-11-19 13:12:30,712:INFO:Initializing Lasso Least Angle Regression
+2026-11-19 13:12:30,712:INFO:Total runtime is 0.3464574694633484 minutes
+2026-11-19 13:12:30,712:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:12:30,713:INFO:Initializing create_model()
+2026-11-19 13:12:30,713:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=llar, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:12:30,713:INFO:Checking exceptions
+2026-11-19 13:12:30,713:INFO:Importing libraries
+2026-11-19 13:12:30,713:INFO:Copying training dataset
+2026-11-19 13:12:30,817:INFO:Defining folds
+2026-11-19 13:12:30,818:INFO:Declaring metric variables
+2026-11-19 13:12:30,818:INFO:Importing untrained model
+2026-11-19 13:12:30,818:INFO:Lasso Least Angle Regression Imported successfully
+2026-11-19 13:12:30,818:INFO:Starting cross validation
+2026-11-19 13:12:30,819:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:12:32,728:INFO:Calculating mean and std
+2026-11-19 13:12:32,729:INFO:Creating metrics dataframe
+2026-11-19 13:12:32,732:INFO:Uploading results into container
+2026-11-19 13:12:32,732:INFO:Uploading model into container now
+2026-11-19 13:12:32,732:INFO:_master_model_container: 6
+2026-11-19 13:12:32,732:INFO:_display_container: 2
+2026-11-19 13:12:32,733:INFO:LassoLars(random_state=42)
+2026-11-19 13:12:32,733:INFO:create_model() successfully completed......................................
+2026-11-19 13:12:32,874:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:12:32,874:INFO:Creating metrics dataframe
+2026-11-19 13:12:32,878:INFO:Initializing Orthogonal Matching Pursuit
+2026-11-19 13:12:32,878:INFO:Total runtime is 0.3825616995493571 minutes
+2026-11-19 13:12:32,878:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:12:32,879:INFO:Initializing create_model()
+2026-11-19 13:12:32,879:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=omp, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:12:32,879:INFO:Checking exceptions
+2026-11-19 13:12:32,879:INFO:Importing libraries
+2026-11-19 13:12:32,879:INFO:Copying training dataset
+2026-11-19 13:12:32,982:INFO:Defining folds
+2026-11-19 13:12:32,982:INFO:Declaring metric variables
+2026-11-19 13:12:32,982:INFO:Importing untrained model
+2026-11-19 13:12:32,982:INFO:Orthogonal Matching Pursuit Imported successfully
+2026-11-19 13:12:32,982:INFO:Starting cross validation
+2026-11-19 13:12:32,983:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:12:34,992:INFO:Calculating mean and std
+2026-11-19 13:12:34,992:INFO:Creating metrics dataframe
+2026-11-19 13:12:34,997:INFO:Uploading results into container
+2026-11-19 13:12:34,997:INFO:Uploading model into container now
+2026-11-19 13:12:34,998:INFO:_master_model_container: 7
+2026-11-19 13:12:34,998:INFO:_display_container: 2
+2026-11-19 13:12:34,998:INFO:OrthogonalMatchingPursuit()
+2026-11-19 13:12:34,998:INFO:create_model() successfully completed......................................
+2026-11-19 13:12:35,177:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:12:35,177:INFO:Creating metrics dataframe
+2026-11-19 13:12:35,182:INFO:Initializing Bayesian Ridge
+2026-11-19 13:12:35,182:INFO:Total runtime is 0.4209587852160136 minutes
+2026-11-19 13:12:35,182:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:12:35,183:INFO:Initializing create_model()
+2026-11-19 13:12:35,183:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=br, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:12:35,183:INFO:Checking exceptions
+2026-11-19 13:12:35,183:INFO:Importing libraries
+2026-11-19 13:12:35,183:INFO:Copying training dataset
+2026-11-19 13:12:35,305:INFO:Defining folds
+2026-11-19 13:12:35,305:INFO:Declaring metric variables
+2026-11-19 13:12:35,305:INFO:Importing untrained model
+2026-11-19 13:12:35,305:INFO:Bayesian Ridge Imported successfully
+2026-11-19 13:12:35,305:INFO:Starting cross validation
+2026-11-19 13:12:35,307:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:12:38,115:INFO:Calculating mean and std
+2026-11-19 13:12:38,115:INFO:Creating metrics dataframe
+2026-11-19 13:12:38,118:INFO:Uploading results into container
+2026-11-19 13:12:38,119:INFO:Uploading model into container now
+2026-11-19 13:12:38,119:INFO:_master_model_container: 8
+2026-11-19 13:12:38,119:INFO:_display_container: 2
+2026-11-19 13:12:38,120:INFO:BayesianRidge()
+2026-11-19 13:12:38,120:INFO:create_model() successfully completed......................................
+2026-11-19 13:12:38,265:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:12:38,265:INFO:Creating metrics dataframe
+2026-11-19 13:12:38,269:INFO:Initializing Passive Aggressive Regressor
+2026-11-19 13:12:38,270:INFO:Total runtime is 0.4724143703778585 minutes
+2026-11-19 13:12:38,270:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:12:38,270:INFO:Initializing create_model()
+2026-11-19 13:12:38,270:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=par, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:12:38,270:INFO:Checking exceptions
+2026-11-19 13:12:38,270:INFO:Importing libraries
+2026-11-19 13:12:38,270:INFO:Copying training dataset
+2026-11-19 13:12:38,370:INFO:Defining folds
+2026-11-19 13:12:38,370:INFO:Declaring metric variables
+2026-11-19 13:12:38,370:INFO:Importing untrained model
+2026-11-19 13:12:38,371:INFO:Passive Aggressive Regressor Imported successfully
+2026-11-19 13:12:38,371:INFO:Starting cross validation
+2026-11-19 13:12:38,372:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:12:41,814:INFO:Calculating mean and std
+2026-11-19 13:12:41,814:INFO:Creating metrics dataframe
+2026-11-19 13:12:41,817:INFO:Uploading results into container
+2026-11-19 13:12:41,817:INFO:Uploading model into container now
+2026-11-19 13:12:41,818:INFO:_master_model_container: 9
+2026-11-19 13:12:41,818:INFO:_display_container: 2
+2026-11-19 13:12:41,818:INFO:PassiveAggressiveRegressor(random_state=42)
+2026-11-19 13:12:41,818:INFO:create_model() successfully completed......................................
+2026-11-19 13:12:41,963:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:12:41,963:INFO:Creating metrics dataframe
+2026-11-19 13:12:41,967:INFO:Initializing Huber Regressor
+2026-11-19 13:12:41,967:INFO:Total runtime is 0.5340435226758321 minutes
+2026-11-19 13:12:41,967:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:12:41,968:INFO:Initializing create_model()
+2026-11-19 13:12:41,968:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=huber, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:12:41,968:INFO:Checking exceptions
+2026-11-19 13:12:41,968:INFO:Importing libraries
+2026-11-19 13:12:41,968:INFO:Copying training dataset
+2026-11-19 13:12:42,073:INFO:Defining folds
+2026-11-19 13:12:42,073:INFO:Declaring metric variables
+2026-11-19 13:12:42,073:INFO:Importing untrained model
+2026-11-19 13:12:42,073:INFO:Huber Regressor Imported successfully
+2026-11-19 13:12:42,073:INFO:Starting cross validation
+2026-11-19 13:12:42,074:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:12:48,942:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-11-19 13:12:49,112:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-11-19 13:12:49,389:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-11-19 13:12:49,445:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-11-19 13:12:49,688:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/sklearn/linear_model/_huber.py:342: ConvergenceWarning: lbfgs failed to converge (status=1):
+STOP: TOTAL NO. of ITERATIONS REACHED LIMIT.
+
+Increase the number of iterations (max_iter) or scale the data as shown in:
+    https://scikit-learn.org/stable/modules/preprocessing.html
+  self.n_iter_ = _check_optimize_result("lbfgs", opt_res, self.max_iter)
+
+2026-11-19 13:12:49,958:INFO:Calculating mean and std
+2026-11-19 13:12:49,958:INFO:Creating metrics dataframe
+2026-11-19 13:12:49,962:INFO:Uploading results into container
+2026-11-19 13:12:49,963:INFO:Uploading model into container now
+2026-11-19 13:12:49,963:INFO:_master_model_container: 10
+2026-11-19 13:12:49,963:INFO:_display_container: 2
+2026-11-19 13:12:49,963:INFO:HuberRegressor()
+2026-11-19 13:12:49,963:INFO:create_model() successfully completed......................................
+2026-11-19 13:12:50,113:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:12:50,113:INFO:Creating metrics dataframe
+2026-11-19 13:12:50,117:INFO:Initializing K Neighbors Regressor
+2026-11-19 13:12:50,118:INFO:Total runtime is 0.6698822816212973 minutes
+2026-11-19 13:12:50,118:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:12:50,118:INFO:Initializing create_model()
+2026-11-19 13:12:50,118:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=knn, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:12:50,118:INFO:Checking exceptions
+2026-11-19 13:12:50,118:INFO:Importing libraries
+2026-11-19 13:12:50,118:INFO:Copying training dataset
+2026-11-19 13:12:50,219:INFO:Defining folds
+2026-11-19 13:12:50,219:INFO:Declaring metric variables
+2026-11-19 13:12:50,219:INFO:Importing untrained model
+2026-11-19 13:12:50,219:INFO:K Neighbors Regressor Imported successfully
+2026-11-19 13:12:50,219:INFO:Starting cross validation
+2026-11-19 13:12:50,220:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:14:10,509:INFO:Calculating mean and std
+2026-11-19 13:14:10,509:INFO:Creating metrics dataframe
+2026-11-19 13:14:10,512:INFO:Uploading results into container
+2026-11-19 13:14:10,512:INFO:Uploading model into container now
+2026-11-19 13:14:10,512:INFO:_master_model_container: 11
+2026-11-19 13:14:10,512:INFO:_display_container: 2
+2026-11-19 13:14:10,513:INFO:KNeighborsRegressor(n_jobs=24)
+2026-11-19 13:14:10,513:INFO:create_model() successfully completed......................................
+2026-11-19 13:14:10,650:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:14:10,650:INFO:Creating metrics dataframe
+2026-11-19 13:14:10,654:INFO:Initializing Decision Tree Regressor
+2026-11-19 13:14:10,654:INFO:Total runtime is 2.0121585766474404 minutes
+2026-11-19 13:14:10,654:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:14:10,655:INFO:Initializing create_model()
+2026-11-19 13:14:10,655:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=dt, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:14:10,655:INFO:Checking exceptions
+2026-11-19 13:14:10,655:INFO:Importing libraries
+2026-11-19 13:14:10,655:INFO:Copying training dataset
+2026-11-19 13:14:10,755:INFO:Defining folds
+2026-11-19 13:14:10,756:INFO:Declaring metric variables
+2026-11-19 13:14:10,756:INFO:Importing untrained model
+2026-11-19 13:14:10,756:INFO:Decision Tree Regressor Imported successfully
+2026-11-19 13:14:10,756:INFO:Starting cross validation
+2026-11-19 13:14:10,757:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:14:15,563:INFO:Calculating mean and std
+2026-11-19 13:14:15,564:INFO:Creating metrics dataframe
+2026-11-19 13:14:15,566:INFO:Uploading results into container
+2026-11-19 13:14:15,567:INFO:Uploading model into container now
+2026-11-19 13:14:15,567:INFO:_master_model_container: 12
+2026-11-19 13:14:15,567:INFO:_display_container: 2
+2026-11-19 13:14:15,568:INFO:DecisionTreeRegressor(random_state=42)
+2026-11-19 13:14:15,568:INFO:create_model() successfully completed......................................
+2026-11-19 13:14:15,709:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:14:15,709:INFO:Creating metrics dataframe
+2026-11-19 13:14:15,713:INFO:Initializing Random Forest Regressor
+2026-11-19 13:14:15,714:INFO:Total runtime is 2.096481025218963 minutes
+2026-11-19 13:14:15,714:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:14:15,714:INFO:Initializing create_model()
+2026-11-19 13:14:15,714:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=rf, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:14:15,714:INFO:Checking exceptions
+2026-11-19 13:14:15,714:INFO:Importing libraries
+2026-11-19 13:14:15,714:INFO:Copying training dataset
+2026-11-19 13:14:15,815:INFO:Defining folds
+2026-11-19 13:14:15,816:INFO:Declaring metric variables
+2026-11-19 13:14:15,816:INFO:Importing untrained model
+2026-11-19 13:14:15,816:INFO:Random Forest Regressor Imported successfully
+2026-11-19 13:14:15,816:INFO:Starting cross validation
+2026-11-19 13:14:15,817:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:15:27,452:INFO:Calculating mean and std
+2026-11-19 13:15:27,452:INFO:Creating metrics dataframe
+2026-11-19 13:15:27,456:INFO:Uploading results into container
+2026-11-19 13:15:27,456:INFO:Uploading model into container now
+2026-11-19 13:15:27,456:INFO:_master_model_container: 13
+2026-11-19 13:15:27,456:INFO:_display_container: 2
+2026-11-19 13:15:27,457:INFO:RandomForestRegressor(n_jobs=24, random_state=42)
+2026-11-19 13:15:27,457:INFO:create_model() successfully completed......................................
+2026-11-19 13:15:27,615:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:15:27,615:INFO:Creating metrics dataframe
+2026-11-19 13:15:27,619:INFO:Initializing Extra Trees Regressor
+2026-11-19 13:15:27,619:INFO:Total runtime is 3.2949104984601334 minutes
+2026-11-19 13:15:27,619:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:15:27,620:INFO:Initializing create_model()
+2026-11-19 13:15:27,620:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=et, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:15:27,620:INFO:Checking exceptions
+2026-11-19 13:15:27,620:INFO:Importing libraries
+2026-11-19 13:15:27,620:INFO:Copying training dataset
+2026-11-19 13:15:27,723:INFO:Defining folds
+2026-11-19 13:15:27,723:INFO:Declaring metric variables
+2026-11-19 13:15:27,724:INFO:Importing untrained model
+2026-11-19 13:15:27,724:INFO:Extra Trees Regressor Imported successfully
+2026-11-19 13:15:27,724:INFO:Starting cross validation
+2026-11-19 13:15:27,725:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:16:12,142:INFO:Calculating mean and std
+2026-11-19 13:16:12,143:INFO:Creating metrics dataframe
+2026-11-19 13:16:12,147:INFO:Uploading results into container
+2026-11-19 13:16:12,147:INFO:Uploading model into container now
+2026-11-19 13:16:12,148:INFO:_master_model_container: 14
+2026-11-19 13:16:12,148:INFO:_display_container: 2
+2026-11-19 13:16:12,148:INFO:ExtraTreesRegressor(n_jobs=24, random_state=42)
+2026-11-19 13:16:12,148:INFO:create_model() successfully completed......................................
+2026-11-19 13:16:12,331:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:16:12,331:INFO:Creating metrics dataframe
+2026-11-19 13:16:12,335:INFO:Initializing AdaBoost Regressor
+2026-11-19 13:16:12,336:INFO:Total runtime is 4.040181267261505 minutes
+2026-11-19 13:16:12,336:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:16:12,336:INFO:Initializing create_model()
+2026-11-19 13:16:12,336:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=ada, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:16:12,336:INFO:Checking exceptions
+2026-11-19 13:16:12,337:INFO:Importing libraries
+2026-11-19 13:16:12,337:INFO:Copying training dataset
+2026-11-19 13:16:12,444:INFO:Defining folds
+2026-11-19 13:16:12,444:INFO:Declaring metric variables
+2026-11-19 13:16:12,444:INFO:Importing untrained model
+2026-11-19 13:16:12,444:INFO:AdaBoost Regressor Imported successfully
+2026-11-19 13:16:12,445:INFO:Starting cross validation
+2026-11-19 13:16:12,446:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:16:44,654:INFO:Calculating mean and std
+2026-11-19 13:16:44,655:INFO:Creating metrics dataframe
+2026-11-19 13:16:44,659:INFO:Uploading results into container
+2026-11-19 13:16:44,659:INFO:Uploading model into container now
+2026-11-19 13:16:44,660:INFO:_master_model_container: 15
+2026-11-19 13:16:44,660:INFO:_display_container: 2
+2026-11-19 13:16:44,661:INFO:AdaBoostRegressor(random_state=42)
+2026-11-19 13:16:44,661:INFO:create_model() successfully completed......................................
+2026-11-19 13:16:44,859:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:16:44,859:INFO:Creating metrics dataframe
+2026-11-19 13:16:44,863:INFO:Initializing Gradient Boosting Regressor
+2026-11-19 13:16:44,863:INFO:Total runtime is 4.582310255368551 minutes
+2026-11-19 13:16:44,863:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:16:44,864:INFO:Initializing create_model()
+2026-11-19 13:16:44,864:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=gbr, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:16:44,864:INFO:Checking exceptions
+2026-11-19 13:16:44,864:INFO:Importing libraries
+2026-11-19 13:16:44,864:INFO:Copying training dataset
+2026-11-19 13:16:44,981:INFO:Defining folds
+2026-11-19 13:16:44,981:INFO:Declaring metric variables
+2026-11-19 13:16:44,981:INFO:Importing untrained model
+2026-11-19 13:16:44,981:INFO:Gradient Boosting Regressor Imported successfully
+2026-11-19 13:16:44,981:INFO:Starting cross validation
+2026-11-19 13:16:44,983:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:17:34,896:INFO:Calculating mean and std
+2026-11-19 13:17:34,897:INFO:Creating metrics dataframe
+2026-11-19 13:17:34,900:INFO:Uploading results into container
+2026-11-19 13:17:34,901:INFO:Uploading model into container now
+2026-11-19 13:17:34,901:INFO:_master_model_container: 16
+2026-11-19 13:17:34,901:INFO:_display_container: 2
+2026-11-19 13:17:34,901:INFO:GradientBoostingRegressor(random_state=42)
+2026-11-19 13:17:34,901:INFO:create_model() successfully completed......................................
+2026-11-19 13:17:35,084:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:17:35,085:INFO:Creating metrics dataframe
+2026-11-19 13:17:35,089:INFO:Initializing Light Gradient Boosting Machine
+2026-11-19 13:17:35,089:INFO:Total runtime is 5.4194008390108745 minutes
+2026-11-19 13:17:35,089:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:17:35,090:INFO:Initializing create_model()
+2026-11-19 13:17:35,090:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=lightgbm, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:17:35,090:INFO:Checking exceptions
+2026-11-19 13:17:35,090:INFO:Importing libraries
+2026-11-19 13:17:35,090:INFO:Copying training dataset
+2026-11-19 13:17:35,193:INFO:Defining folds
+2026-11-19 13:17:35,194:INFO:Declaring metric variables
+2026-11-19 13:17:35,194:INFO:Importing untrained model
+2026-11-19 13:17:35,194:INFO:Light Gradient Boosting Machine Imported successfully
+2026-11-19 13:17:35,194:INFO:Starting cross validation
+2026-11-19 13:17:35,195:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:17:38,183:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:32:01,571:INFO:Calculating mean and std
+2026-11-19 13:32:01,572:INFO:Creating metrics dataframe
+2026-11-19 13:32:01,575:INFO:Uploading results into container
+2026-11-19 13:32:01,575:INFO:Uploading model into container now
+2026-11-19 13:32:01,576:INFO:_master_model_container: 17
+2026-11-19 13:32:01,576:INFO:_display_container: 2
+2026-11-19 13:32:01,576:INFO:LGBMRegressor(n_jobs=24, random_state=42)
+2026-11-19 13:32:01,576:INFO:create_model() successfully completed......................................
+2026-11-19 13:32:01,754:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:32:01,754:INFO:Creating metrics dataframe
+2026-11-19 13:32:01,758:INFO:Initializing Dummy Regressor
+2026-11-19 13:32:01,758:INFO:Total runtime is 19.86388988494873 minutes
+2026-11-19 13:32:01,758:INFO:SubProcess create_model() called ==================================
+2026-11-19 13:32:01,759:INFO:Initializing create_model()
+2026-11-19 13:32:01,759:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=dummy, fold=GroupKFold(n_splits=5), round=4, cross_validation=True, predict=True, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=False, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=<pycaret.internal.display.display.CommonDisplay object at 0x7f36ec9a1cd0>, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:32:01,759:INFO:Checking exceptions
+2026-11-19 13:32:01,759:INFO:Importing libraries
+2026-11-19 13:32:01,759:INFO:Copying training dataset
+2026-11-19 13:32:01,864:INFO:Defining folds
+2026-11-19 13:32:01,865:INFO:Declaring metric variables
+2026-11-19 13:32:01,865:INFO:Importing untrained model
+2026-11-19 13:32:01,865:INFO:Dummy Regressor Imported successfully
+2026-11-19 13:32:01,865:INFO:Starting cross validation
+2026-11-19 13:32:01,866:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:32:04,579:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:32:06,086:INFO:Calculating mean and std
+2026-11-19 13:32:06,087:INFO:Creating metrics dataframe
+2026-11-19 13:32:06,091:INFO:Uploading results into container
+2026-11-19 13:32:06,092:INFO:Uploading model into container now
+2026-11-19 13:32:06,092:INFO:_master_model_container: 18
+2026-11-19 13:32:06,092:INFO:_display_container: 2
+2026-11-19 13:32:06,093:INFO:DummyRegressor()
+2026-11-19 13:32:06,093:INFO:create_model() successfully completed......................................
+2026-11-19 13:32:06,286:INFO:SubProcess create_model() end ==================================
+2026-11-19 13:32:06,286:INFO:Creating metrics dataframe
+2026-11-19 13:32:06,294:INFO:Initializing create_model()
+2026-11-19 13:32:06,294:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=RandomForestRegressor(n_jobs=24, random_state=42), fold=GroupKFold(n_splits=5), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:32:06,294:INFO:Checking exceptions
+2026-11-19 13:32:06,295:INFO:Importing libraries
+2026-11-19 13:32:06,295:INFO:Copying training dataset
+2026-11-19 13:32:06,404:INFO:Defining folds
+2026-11-19 13:32:06,404:INFO:Declaring metric variables
+2026-11-19 13:32:06,404:INFO:Importing untrained model
+2026-11-19 13:32:06,404:INFO:Declaring custom model
+2026-11-19 13:32:06,405:INFO:Random Forest Regressor Imported successfully
+2026-11-19 13:32:06,406:INFO:Cross validation set to False
+2026-11-19 13:32:06,406:INFO:Fitting Model
+2026-11-19 13:32:26,296:INFO:RandomForestRegressor(n_jobs=24, random_state=42)
+2026-11-19 13:32:26,296:INFO:create_model() successfully completed......................................
+2026-11-19 13:32:26,481:INFO:Initializing create_model()
+2026-11-19 13:32:26,481:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=ExtraTreesRegressor(n_jobs=24, random_state=42), fold=GroupKFold(n_splits=5), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:32:26,481:INFO:Checking exceptions
+2026-11-19 13:32:26,482:INFO:Importing libraries
+2026-11-19 13:32:26,482:INFO:Copying training dataset
+2026-11-19 13:32:26,602:INFO:Defining folds
+2026-11-19 13:32:26,602:INFO:Declaring metric variables
+2026-11-19 13:32:26,603:INFO:Importing untrained model
+2026-11-19 13:32:26,603:INFO:Declaring custom model
+2026-11-19 13:32:26,603:INFO:Extra Trees Regressor Imported successfully
+2026-11-19 13:32:26,605:INFO:Cross validation set to False
+2026-11-19 13:32:26,605:INFO:Fitting Model
+2026-11-19 13:32:38,684:INFO:ExtraTreesRegressor(n_jobs=24, random_state=42)
+2026-11-19 13:32:38,684:INFO:create_model() successfully completed......................................
+2026-11-19 13:32:38,855:INFO:Initializing create_model()
+2026-11-19 13:32:38,856:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=KNeighborsRegressor(n_jobs=24), fold=GroupKFold(n_splits=5), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:32:38,856:INFO:Checking exceptions
+2026-11-19 13:32:38,857:INFO:Importing libraries
+2026-11-19 13:32:38,857:INFO:Copying training dataset
+2026-11-19 13:32:38,984:INFO:Defining folds
+2026-11-19 13:32:38,984:INFO:Declaring metric variables
+2026-11-19 13:32:38,985:INFO:Importing untrained model
+2026-11-19 13:32:38,985:INFO:Declaring custom model
+2026-11-19 13:32:38,985:INFO:K Neighbors Regressor Imported successfully
+2026-11-19 13:32:38,986:INFO:Cross validation set to False
+2026-11-19 13:32:38,986:INFO:Fitting Model
+2026-11-19 13:32:40,334:INFO:KNeighborsRegressor(n_jobs=24)
+2026-11-19 13:32:40,334:INFO:create_model() successfully completed......................................
+2026-11-19 13:32:40,483:INFO:Initializing create_model()
+2026-11-19 13:32:40,483:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=LGBMRegressor(n_jobs=24, random_state=42), fold=GroupKFold(n_splits=5), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:32:40,483:INFO:Checking exceptions
+2026-11-19 13:32:40,483:INFO:Importing libraries
+2026-11-19 13:32:40,483:INFO:Copying training dataset
+2026-11-19 13:32:40,584:INFO:Defining folds
+2026-11-19 13:32:40,584:INFO:Declaring metric variables
+2026-11-19 13:32:40,585:INFO:Importing untrained model
+2026-11-19 13:32:40,585:INFO:Declaring custom model
+2026-11-19 13:32:40,586:INFO:Light Gradient Boosting Machine Imported successfully
+2026-11-19 13:32:40,587:INFO:Cross validation set to False
+2026-11-19 13:32:40,587:INFO:Fitting Model
+2026-11-19 13:32:42,022:INFO:[LightGBM] [Warning] Found whitespace in feature_names, replace with underlines
+2026-11-19 13:32:42,449:INFO:[LightGBM] [Info] Auto-choosing row-wise multi-threading, the overhead of testing was 0.241050 seconds.
+2026-11-19 13:32:42,449:INFO:You can set `force_row_wise=true` to remove the overhead.
+2026-11-19 13:32:42,449:INFO:And if memory is not enough, you can set `force_col_wise=true`.
+2026-11-19 13:32:42,450:INFO:[LightGBM] [Info] Total Bins 1731
+2026-11-19 13:32:42,457:INFO:[LightGBM] [Info] Number of data points in the train set: 301858, number of used features: 36
+2026-11-19 13:32:42,473:INFO:[LightGBM] [Info] Start training from score 165.709466
+2026-11-19 13:33:13,805:INFO:LGBMRegressor(n_jobs=24, random_state=42)
+2026-11-19 13:33:13,805:INFO:create_model() successfully completed......................................
+2026-11-19 13:33:13,983:INFO:Initializing create_model()
+2026-11-19 13:33:13,983:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=GradientBoostingRegressor(random_state=42), fold=GroupKFold(n_splits=5), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:33:13,983:INFO:Checking exceptions
+2026-11-19 13:33:13,984:INFO:Importing libraries
+2026-11-19 13:33:13,984:INFO:Copying training dataset
+2026-11-19 13:33:14,088:INFO:Defining folds
+2026-11-19 13:33:14,088:INFO:Declaring metric variables
+2026-11-19 13:33:14,088:INFO:Importing untrained model
+2026-11-19 13:33:14,088:INFO:Declaring custom model
+2026-11-19 13:33:14,089:INFO:Gradient Boosting Regressor Imported successfully
+2026-11-19 13:33:14,090:INFO:Cross validation set to False
+2026-11-19 13:33:14,090:INFO:Fitting Model
+2026-11-19 13:34:12,757:INFO:GradientBoostingRegressor(random_state=42)
+2026-11-19 13:34:12,758:INFO:create_model() successfully completed......................................
+2026-11-19 13:34:13,003:INFO:Initializing create_model()
+2026-11-19 13:34:13,003:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=DecisionTreeRegressor(random_state=42), fold=GroupKFold(n_splits=5), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:34:13,003:INFO:Checking exceptions
+2026-11-19 13:34:13,003:INFO:Importing libraries
+2026-11-19 13:34:13,003:INFO:Copying training dataset
+2026-11-19 13:34:13,124:INFO:Defining folds
+2026-11-19 13:34:13,124:INFO:Declaring metric variables
+2026-11-19 13:34:13,125:INFO:Importing untrained model
+2026-11-19 13:34:13,125:INFO:Declaring custom model
+2026-11-19 13:34:13,125:INFO:Decision Tree Regressor Imported successfully
+2026-11-19 13:34:13,126:INFO:Cross validation set to False
+2026-11-19 13:34:13,126:INFO:Fitting Model
+2026-11-19 13:34:17,993:INFO:DecisionTreeRegressor(random_state=42)
+2026-11-19 13:34:17,993:INFO:create_model() successfully completed......................................
+2026-11-19 13:34:18,227:INFO:Initializing create_model()
+2026-11-19 13:34:18,228:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=Ridge(random_state=42), fold=GroupKFold(n_splits=5), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:34:18,228:INFO:Checking exceptions
+2026-11-19 13:34:18,228:INFO:Importing libraries
+2026-11-19 13:34:18,228:INFO:Copying training dataset
+2026-11-19 13:34:18,341:INFO:Defining folds
+2026-11-19 13:34:18,341:INFO:Declaring metric variables
+2026-11-19 13:34:18,341:INFO:Importing untrained model
+2026-11-19 13:34:18,342:INFO:Declaring custom model
+2026-11-19 13:34:18,342:INFO:Ridge Regression Imported successfully
+2026-11-19 13:34:18,343:INFO:Cross validation set to False
+2026-11-19 13:34:18,344:INFO:Fitting Model
+2026-11-19 13:34:19,841:INFO:Ridge(random_state=42)
+2026-11-19 13:34:19,841:INFO:create_model() successfully completed......................................
+2026-11-19 13:34:20,161:INFO:Initializing create_model()
+2026-11-19 13:34:20,161:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=LinearRegression(n_jobs=24), fold=GroupKFold(n_splits=5), round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 13:34:20,161:INFO:Checking exceptions
+2026-11-19 13:34:20,162:INFO:Importing libraries
+2026-11-19 13:34:20,162:INFO:Copying training dataset
+2026-11-19 13:34:20,313:INFO:Defining folds
+2026-11-19 13:34:20,313:INFO:Declaring metric variables
+2026-11-19 13:34:20,313:INFO:Importing untrained model
+2026-11-19 13:34:20,313:INFO:Declaring custom model
+2026-11-19 13:34:20,313:INFO:Linear Regression Imported successfully
+2026-11-19 13:34:20,314:INFO:Cross validation set to False
+2026-11-19 13:34:20,315:INFO:Fitting Model
+2026-11-19 13:34:22,013:INFO:LinearRegression(n_jobs=24)
+2026-11-19 13:34:22,013:INFO:create_model() successfully completed......................................
+2026-11-19 13:34:22,233:INFO:_master_model_container: 18
+2026-11-19 13:34:22,234:INFO:_display_container: 2
+2026-11-19 13:34:22,235:INFO:[RandomForestRegressor(n_jobs=24, random_state=42), ExtraTreesRegressor(n_jobs=24, random_state=42), KNeighborsRegressor(n_jobs=24), LGBMRegressor(n_jobs=24, random_state=42), GradientBoostingRegressor(random_state=42), DecisionTreeRegressor(random_state=42), Ridge(random_state=42), LinearRegression(n_jobs=24)]
+2026-11-19 13:34:22,235:INFO:compare_models() successfully completed......................................
+2026-11-19 13:34:23,308:INFO:Initializing predict_model()
+2026-11-19 13:34:23,308:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=RandomForestRegressor(n_jobs=24, random_state=42), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x7f37575c7ba0>)
+2026-11-19 13:34:23,308:INFO:Checking exceptions
+2026-11-19 13:34:23,308:INFO:Preloading libraries
+2026-11-19 13:34:23,888:WARNING:'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+
+2026-11-19 13:34:24,259:INFO:Initializing predict_model()
+2026-11-19 13:34:24,259:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=ExtraTreesRegressor(n_jobs=24, random_state=42), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x7f37749d7c40>)
+2026-11-19 13:34:24,259:INFO:Checking exceptions
+2026-11-19 13:34:24,259:INFO:Preloading libraries
+2026-11-19 13:34:24,806:WARNING:'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+
+2026-11-19 13:34:25,183:INFO:Initializing predict_model()
+2026-11-19 13:34:25,183:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=KNeighborsRegressor(n_jobs=24), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x7f37749d5580>)
+2026-11-19 13:34:25,184:INFO:Checking exceptions
+2026-11-19 13:34:25,184:INFO:Preloading libraries
+2026-11-19 13:34:37,388:WARNING:'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+
+2026-11-19 13:34:37,780:INFO:Initializing predict_model()
+2026-11-19 13:34:37,780:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=LGBMRegressor(n_jobs=24, random_state=42), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x7f379bf1dda0>)
+2026-11-19 13:34:37,780:INFO:Checking exceptions
+2026-11-19 13:34:37,780:INFO:Preloading libraries
+2026-11-19 13:34:38,060:WARNING:'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+
+2026-11-19 13:34:38,440:INFO:Initializing predict_model()
+2026-11-19 13:34:38,441:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=GradientBoostingRegressor(random_state=42), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x7f37575c7920>)
+2026-11-19 13:34:38,441:INFO:Checking exceptions
+2026-11-19 13:34:38,441:INFO:Preloading libraries
+2026-11-19 13:34:38,779:WARNING:'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+
+2026-11-19 13:34:39,166:INFO:Initializing predict_model()
+2026-11-19 13:34:39,166:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=DecisionTreeRegressor(random_state=42), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x7f37beaea2a0>)
+2026-11-19 13:34:39,166:INFO:Checking exceptions
+2026-11-19 13:34:39,166:INFO:Preloading libraries
+2026-11-19 13:34:39,452:WARNING:'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+
+2026-11-19 13:34:39,830:INFO:Initializing predict_model()
+2026-11-19 13:34:39,830:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=Ridge(random_state=42), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x7f37575c5e40>)
+2026-11-19 13:34:39,830:INFO:Checking exceptions
+2026-11-19 13:34:39,830:INFO:Preloading libraries
+2026-11-19 13:34:40,071:WARNING:'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+
+2026-11-19 13:34:40,525:INFO:Initializing predict_model()
+2026-11-19 13:34:40,525:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=LinearRegression(n_jobs=24), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x7f379bf1dda0>)
+2026-11-19 13:34:40,525:INFO:Checking exceptions
+2026-11-19 13:34:40,525:INFO:Preloading libraries
+2026-11-19 13:34:40,778:WARNING:'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+
+2026-11-19 13:38:00,936:WARNING:optuna.visualization.matplotlib._optimization_history.plot_optimization_history is experimental (supported from v2.2.0). The interface can change in the future.
+
+2026-11-19 13:38:01,163:WARNING:optuna.visualization.matplotlib._param_importances.plot_param_importances is experimental (supported from v2.2.0). The interface can change in the future.
+
+2026-11-19 13:38:01,848:INFO:Initializing create_model()
+2026-11-19 13:38:01,848:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=rf, fold=None, round=4, cross_validation=True, predict=True, fit_kwargs=None, groups=None, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=True, system=True, add_to_model_list=True, metrics=None, display=None, model_only=True, return_train_score=False, error_score=0.0, kwargs={'n_jobs': 24, 'n_estimators': 200, 'max_depth': 26, 'min_samples_leaf': 3, 'max_features': 0.569314001498736, 'max_samples': 0.6351740864618268})
+2026-11-19 13:38:01,848:INFO:Checking exceptions
+2026-11-19 13:38:01,849:INFO:Importing libraries
+2026-11-19 13:38:01,850:INFO:Copying training dataset
+2026-11-19 13:38:01,982:INFO:Defining folds
+2026-11-19 13:38:01,982:INFO:Declaring metric variables
+2026-11-19 13:38:01,983:INFO:Importing untrained model
+2026-11-19 13:38:01,983:INFO:Random Forest Regressor Imported successfully
+2026-11-19 13:38:01,983:INFO:Starting cross validation
+2026-11-19 13:38:01,985:INFO:Cross validating with GroupKFold(n_splits=5), n_jobs=24
+2026-11-19 13:38:04,611:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:38:05,218:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:38:05,257:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:38:05,259:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:38:05,302:WARNING:/data/hagasi_userdata/home_directory_overflow_02092025/adggEda/.micromamba/envs/ndvi/lib/python3.11/site-packages/_distutils_hack/__init__.py:30: UserWarning: Setuptools is replacing distutils. Support for replacing an already imported distutils is deprecated. In the future, this condition will fail. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+
+2026-11-19 13:38:57,962:INFO:Calculating mean and std
+2026-11-19 13:38:57,963:INFO:Creating metrics dataframe
+2026-11-19 13:38:57,966:INFO:Finalizing model
+2026-11-19 13:39:12,016:INFO:Uploading results into container
+2026-11-19 13:39:12,017:INFO:Uploading model into container now
+2026-11-19 13:39:12,024:INFO:_master_model_container: 19
+2026-11-19 13:39:12,024:INFO:_display_container: 11
+2026-11-19 13:39:12,025:INFO:RandomForestRegressor(max_depth=26, max_features=0.569314001498736,
+                      max_samples=0.6351740864618268, min_samples_leaf=3,
+                      n_estimators=200, n_jobs=24, random_state=42)
+2026-11-19 13:39:12,025:INFO:create_model() successfully completed......................................
+2026-11-19 13:39:13,082:INFO:Initializing predict_model()
+2026-11-19 13:39:13,082:INFO:predict_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=RandomForestRegressor(max_depth=26, max_features=0.569314001498736,
+                      max_samples=0.6351740864618268, min_samples_leaf=3,
+                      n_estimators=200, n_jobs=24, random_state=42), probability_threshold=None, encoded_labels=False, raw_score=False, round=4, verbose=True, ml_usecase=None, preprocess=True, encode_labels=<function _SupervisedExperiment.predict_model.<locals>.encode_labels at 0x7f37575c7a60>)
+2026-11-19 13:39:13,082:INFO:Checking exceptions
+2026-11-19 13:39:13,082:INFO:Preloading libraries
+2026-11-19 13:39:13,598:WARNING:'squared' is deprecated in version 1.4 and will be removed in 1.6. To calculate the root mean squared error, use the function'root_mean_squared_error'.
+
+2026-11-19 13:39:14,015:INFO:Initializing plot_model()
+2026-11-19 13:39:14,015:INFO:plot_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=RandomForestRegressor(max_depth=26, max_features=0.569314001498736,
+                      max_samples=0.6351740864618268, min_samples_leaf=3,
+                      n_estimators=200, n_jobs=24, random_state=42), plot=feature, scale=1, save=True, fold=None, fit_kwargs=None, plot_kwargs={}, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2026-11-19 13:39:14,015:INFO:Checking exceptions
+2026-11-19 13:39:14,097:INFO:Preloading libraries
+2026-11-19 13:39:14,871:INFO:Copying training dataset
+2026-11-19 13:39:14,872:INFO:Plot type: feature
+2026-11-19 13:39:14,873:WARNING:No coef_ found. Trying feature_importances_
+2026-11-19 13:39:15,129:INFO:Saving 'Feature Importance.png'
+2026-11-19 13:39:15,310:INFO:Visual Rendered Successfully
+2026-11-19 13:39:15,535:INFO:plot_model() successfully completed......................................
+2026-11-19 13:39:15,561:INFO:Initializing plot_model()
+2026-11-19 13:39:15,561:INFO:plot_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=RandomForestRegressor(max_depth=26, max_features=0.569314001498736,
+                      max_samples=0.6351740864618268, min_samples_leaf=3,
+                      n_estimators=200, n_jobs=24, random_state=42), plot=residuals, scale=1, save=True, fold=None, fit_kwargs=None, plot_kwargs={'train_color': '#463480', 'test_color': '#9bd93c', 'line_color': '#21918c', 'train_alpha': 0.5, 'test_alpha': 0.5}, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2026-11-19 13:39:15,561:INFO:Checking exceptions
+2026-11-19 13:39:15,642:INFO:Preloading libraries
+2026-11-19 13:39:16,363:INFO:Copying training dataset
+2026-11-19 13:39:16,363:INFO:Plot type: residuals
+2026-11-19 13:39:16,860:INFO:Fitting Model
+2026-11-19 13:39:16,861:WARNING:X does not have valid feature names, but RandomForestRegressor was fitted with feature names
+
+2026-11-19 13:39:18,722:INFO:Scoring test/hold-out set
+2026-11-19 13:39:19,315:INFO:Saving 'Residuals.png'
+2026-11-19 13:39:23,568:INFO:Visual Rendered Successfully
+2026-11-19 13:39:23,808:INFO:plot_model() successfully completed......................................
+2026-11-19 13:39:23,829:INFO:Initializing plot_model()
+2026-11-19 13:39:23,829:INFO:plot_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=RandomForestRegressor(max_depth=26, max_features=0.569314001498736,
+                      max_samples=0.6351740864618268, min_samples_leaf=3,
+                      n_estimators=200, n_jobs=24, random_state=42), plot=error, scale=1, save=True, fold=None, fit_kwargs=None, plot_kwargs={'point_color': '#21918c', 'line_color': '#463480'}, groups=None, feature_name=None, label=False, verbose=True, system=True, display=None, display_format=None)
+2026-11-19 13:39:23,829:INFO:Checking exceptions
+2026-11-19 13:39:23,917:INFO:Preloading libraries
+2026-11-19 13:39:24,653:INFO:Copying training dataset
+2026-11-19 13:39:24,653:INFO:Plot type: error
+2026-11-19 13:39:25,119:INFO:Fitting Model
+2026-11-19 13:39:25,120:WARNING:X does not have valid feature names, but RandomForestRegressor was fitted with feature names
+
+2026-11-19 13:39:25,120:INFO:Scoring test/hold-out set
+2026-11-19 13:39:25,702:INFO:Saving 'Prediction Error.png'
+2026-11-19 13:39:26,703:INFO:Visual Rendered Successfully
+2026-11-19 13:39:26,917:INFO:plot_model() successfully completed......................................
+2026-11-19 13:39:26,936:INFO:Initializing get_config()
+2026-11-19 13:39:26,936:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, variable=X_test_transformed)
+2026-11-19 13:39:27,038:INFO:Variable: X_test returned as         Country_Ethiopia  Country_Tanzania  ...  WindDirection  WindSpeed
+301858               0.0               1.0  ...     124.099998       1.97
+301859               0.0               1.0  ...     124.099998       1.97
+301860               0.0               1.0  ...     117.699997       2.34
+301861               0.0               1.0  ...     166.500000       2.33
+301862               0.0               1.0  ...     117.699997       2.34
+...                  ...               ...  ...            ...        ...
+378147               1.0               0.0  ...     101.900002       1.75
+378148               0.0               1.0  ...     112.099998       1.95
+378149               0.0               1.0  ...     112.099998       1.95
+378150               0.0               1.0  ...     112.099998       1.95
+378151               0.0               1.0  ...     112.099998       1.95
+
+[76294 rows x 38 columns]
+2026-11-19 13:39:27,038:INFO:get_config() successfully completed......................................
+2026-11-19 13:39:27,038:INFO:Initializing get_config()
+2026-11-19 13:39:27,038:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, variable=y_test_transformed)
+2026-11-19 13:39:27,098:INFO:Variable: y_test returned as 301858    157.0
+301859    154.0
+301860    163.0
+301861    172.0
+301862    166.0
+          ...  
+378147    175.0
+378148    160.0
+378149    158.0
+378150    169.0
+378151    159.0
+Name: Weight(cm), Length: 76294, dtype: float32
+2026-11-19 13:39:27,098:INFO:get_config() successfully completed......................................
+2026-11-19 16:42:47,434:INFO:Initializing save_model()
+2026-11-19 16:42:47,435:INFO:save_model(model=RandomForestRegressor(max_depth=28, max_features=0.5342068766040429,
+                      max_samples=0.5723285766469594, min_samples_leaf=3,
+                      n_estimators=300, n_jobs=24, random_state=42), model_name=/tmp/mlrun__w5vaq86/model_v6Features_20MilkOptimised, prep_pipe_=Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Lactation_week', 'AgeinMonths',
+                                             'Humidity', 'Precipitation',
+                                             'Temperature', 'ndvi',
+                                             'Water(ltrs)', 'Concentrate mixes',
+                                             'Tef straw', 'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'WindDirection',
+                                             'WindSpeed'],
+                                    trans...
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['farmtype', 'Country', 'mainBreed',
+                                             'breedComposition'],
+                                    transformer=OneHotEncoder(cols=['farmtype',
+                                                                    'Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames()))]), verbose=True, use_case=MLUsecase.REGRESSION, kwargs={})
+2026-11-19 16:42:47,435:INFO:Adding model into prep_pipe
+2026-11-19 16:42:48,709:INFO:/tmp/mlrun__w5vaq86/model_v6Features_20MilkOptimised.pkl saved in current working directory
+2026-11-19 16:42:48,718:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Lactation_week', 'AgeinMonths',
+                                             'Humidity', 'Precipitation',
+                                             'Temperature', 'ndvi',
+                                             'Water(ltrs)', 'Concentrate mixes',
+                                             'Tef straw', 'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'WindDirection',
+                                             'WindSpeed'],
+                                    transformer=Simp...
+                                    transformer=OneHotEncoder(cols=['farmtype',
+                                                                    'Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames())),
+                ('trained_model',
+                 RandomForestRegressor(max_depth=28,
+                                       max_features=0.5342068766040429,
+                                       max_samples=0.5723285766469594,
+                                       min_samples_leaf=3, n_estimators=300,
+                                       n_jobs=24, random_state=42))])
+2026-11-19 16:42:48,718:INFO:save_model() successfully completed......................................
+2026-11-19 16:43:09,323:INFO:Initializing get_config()
+2026-11-19 16:43:09,323:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, variable=X)
+2026-11-19 16:43:09,380:INFO:Variable:  returned as         Lactation_week          farmtype  ... WindDirection WindSpeed
+0                  0.0  Small Scale Farm  ...     91.099998      2.54
+1                  0.0  Small Scale Farm  ...    106.500000      1.81
+2                  0.0  Small Scale Farm  ...    124.099998      1.97
+3                 20.0  Small Scale Farm  ...    124.099998      1.97
+4                  0.0  Small Scale Farm  ...    106.500000      1.81
+...                ...               ...  ...           ...       ...
+369786            22.0  Small Scale Farm  ...     66.599998      1.60
+369787            23.0  Small Scale Farm  ...     66.599998      1.60
+369788            47.0  Large Scale Farm  ...    171.300003      1.58
+369789            42.0  Small Scale Farm  ...      9.500000      2.21
+369790            48.0  Small Scale Farm  ...     66.599998      1.60
+
+[369791 rows x 20 columns]
+2026-11-19 16:43:09,381:INFO:get_config() successfully completed......................................
+2026-11-19 16:43:09,381:INFO:Initializing get_config()
+2026-11-19 16:43:09,381:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, variable=fold_groups_param)
+2026-11-19 16:43:09,382:INFO:Variable: fold_ returned as 0           35941
+1            2627
+2           11053
+3           11107
+4            2756
+           ...   
+297067    1019221
+297068    1019227
+297069     980866
+297070     989048
+297071     968605
+Name: animalid, Length: 297072, dtype: category
+Categories (33254, object): ['10', '1000064', '1000124', '1000126', ..., '999840', '999868',
+                             '999967', '999968']
+2026-11-19 16:43:09,382:INFO:get_config() successfully completed......................................
+2026-11-19 16:43:09,468:INFO:Initializing finalize_model()
+2026-11-19 16:43:09,468:INFO:finalize_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, estimator=RandomForestRegressor(max_depth=28, max_features=0.5342068766040429,
+                      max_samples=0.5723285766469594, min_samples_leaf=3,
+                      n_estimators=300, n_jobs=24, random_state=42), fit_kwargs=None, groups=0           35941
+1            2627
+2           11053
+3           11107
+4            2756
+           ...   
+369786    holdout
+369787    holdout
+369788    holdout
+369789    holdout
+369790    holdout
+Name: animalid, Length: 369791, dtype: object, model_only=False, experiment_custom_tags=None)
+2026-11-19 16:43:09,468:INFO:Finalizing RandomForestRegressor(max_depth=28, max_features=0.5342068766040429,
+                      max_samples=0.5723285766469594, min_samples_leaf=3,
+                      n_estimators=300, n_jobs=24, random_state=42)
+2026-11-19 16:43:09,506:INFO:Initializing create_model()
+2026-11-19 16:43:09,506:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f84a71f1f50>, estimator=RandomForestRegressor(max_depth=28, max_features=0.5342068766040429,
+                      max_samples=0.5723285766469594, min_samples_leaf=3,
+                      n_estimators=300, n_jobs=24, random_state=42), fold=None, round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=0           35941
+1            2627
+2           11053
+3           11107
+4            2756
+           ...   
+369786    holdout
+369787    holdout
+369788    holdout
+369789    holdout
+369790    holdout
+Name: animalid, Length: 369791, dtype: object, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=False, metrics=None, display=None, model_only=False, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 16:43:09,506:INFO:Checking exceptions
+2026-11-19 16:43:09,507:INFO:Importing libraries
+2026-11-19 16:43:09,507:INFO:Copying training dataset
+2026-11-19 16:43:09,531:INFO:Defining folds
+2026-11-19 16:43:09,531:INFO:Declaring metric variables
+2026-11-19 16:43:09,532:INFO:Importing untrained model
+2026-11-19 16:43:09,532:INFO:Declaring custom model
+2026-11-19 16:43:09,533:INFO:Random Forest Regressor Imported successfully
+2026-11-19 16:43:09,534:INFO:Cross validation set to False
+2026-11-19 16:43:09,534:INFO:Fitting Model
+2026-11-19 16:43:33,247:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Lactation_week', 'AgeinMonths',
+                                             'Humidity', 'Precipitation',
+                                             'Temperature', 'ndvi',
+                                             'Water(ltrs)', 'Concentrate mixes',
+                                             'Tef straw', 'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'WindDirection',
+                                             'WindSpeed'],
+                                    transformer=Simp...
+                                    transformer=OneHotEncoder(cols=['farmtype',
+                                                                    'Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames())),
+                ('actual_estimator',
+                 RandomForestRegressor(max_depth=28,
+                                       max_features=0.5342068766040429,
+                                       max_samples=0.5723285766469594,
+                                       min_samples_leaf=3, n_estimators=300,
+                                       n_jobs=24, random_state=42))])
+2026-11-19 16:43:33,247:INFO:create_model() successfully completed......................................
+2026-11-19 16:43:33,607:INFO:_master_model_container: 1
+2026-11-19 16:43:33,607:INFO:_display_container: 3
+2026-11-19 16:43:33,615:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Lactation_week', 'AgeinMonths',
+                                             'Humidity', 'Precipitation',
+                                             'Temperature', 'ndvi',
+                                             'Water(ltrs)', 'Concentrate mixes',
+                                             'Tef straw', 'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'WindDirection',
+                                             'WindSpeed'],
+                                    transformer=Simp...
+                                    transformer=OneHotEncoder(cols=['farmtype',
+                                                                    'Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames())),
+                ('actual_estimator',
+                 RandomForestRegressor(max_depth=28,
+                                       max_features=0.5342068766040429,
+                                       max_samples=0.5723285766469594,
+                                       min_samples_leaf=3, n_estimators=300,
+                                       n_jobs=24, random_state=42))])
+2026-11-19 16:43:33,615:INFO:finalize_model() successfully completed......................................
+2026-11-19 16:43:33,892:INFO:Initializing save_model()
+2026-11-19 16:43:33,892:INFO:save_model(model=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Lactation_week', 'AgeinMonths',
+                                             'Humidity', 'Precipitation',
+                                             'Temperature', 'ndvi',
+                                             'Water(ltrs)', 'Concentrate mixes',
+                                             'Tef straw', 'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'WindDirection',
+                                             'WindSpeed'],
+                                    transformer=Simp...
+                                    transformer=OneHotEncoder(cols=['farmtype',
+                                                                    'Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames())),
+                ('actual_estimator',
+                 RandomForestRegressor(max_depth=28,
+                                       max_features=0.5342068766040429,
+                                       max_samples=0.5723285766469594,
+                                       min_samples_leaf=3, n_estimators=300,
+                                       n_jobs=24, random_state=42))]), model_name=/tmp/mlrun__w5vaq86/final_v6Features_20MilkOptimised, prep_pipe_=Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Lactation_week', 'AgeinMonths',
+                                             'Humidity', 'Precipitation',
+                                             'Temperature', 'ndvi',
+                                             'Water(ltrs)', 'Concentrate mixes',
+                                             'Tef straw', 'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'WindDirection',
+                                             'WindSpeed'],
+                                    trans...
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['farmtype', 'Country', 'mainBreed',
+                                             'breedComposition'],
+                                    transformer=OneHotEncoder(cols=['farmtype',
+                                                                    'Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames()))]), verbose=True, use_case=MLUsecase.REGRESSION, kwargs={})
+2026-11-19 16:43:33,892:INFO:Adding model into prep_pipe
+2026-11-19 16:43:33,892:WARNING:Only Model saved as it was a pipeline.
+2026-11-19 16:43:34,864:INFO:/tmp/mlrun__w5vaq86/final_v6Features_20MilkOptimised.pkl saved in current working directory
+2026-11-19 16:43:34,872:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['Lactation_week', 'AgeinMonths',
+                                             'Humidity', 'Precipitation',
+                                             'Temperature', 'ndvi',
+                                             'Water(ltrs)', 'Concentrate mixes',
+                                             'Tef straw', 'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'WindDirection',
+                                             'WindSpeed'],
+                                    transformer=Simp...
+                                    transformer=OneHotEncoder(cols=['farmtype',
+                                                                    'Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames())),
+                ('actual_estimator',
+                 RandomForestRegressor(max_depth=28,
+                                       max_features=0.5342068766040429,
+                                       max_samples=0.5723285766469594,
+                                       min_samples_leaf=3, n_estimators=300,
+                                       n_jobs=24, random_state=42))])
+2026-11-19 16:43:34,872:INFO:save_model() successfully completed......................................
+2026-11-19 16:45:04,676:INFO:Initializing save_model()
+2026-11-19 16:45:04,676:INFO:save_model(model=RandomForestRegressor(max_depth=26, max_features=0.569314001498736,
+                      max_samples=0.6351740864618268, min_samples_leaf=3,
+                      n_estimators=200, n_jobs=24, random_state=42), model_name=/tmp/mlrun_jv1h2ruh/model_v8Features20_WeightOptimised, prep_pipe_=Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['sex', 'Water(ltrs)',
+                                             'Concentrate mixes', 'Tef straw',
+                                             'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'Humidity',
+                                             'Precipitation', 'Temperature',
+                                             'AgeinMonths', 'ndvi',
+                                             'WindDirection', 'WindSpeed'],
+                                    transformer=Simp...
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['Country', 'mainBreed',
+                                             'breedComposition', 'farmType'],
+                                    transformer=OneHotEncoder(cols=['Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition',
+                                                                    'farmType'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames()))]), verbose=True, use_case=MLUsecase.REGRESSION, kwargs={})
+2026-11-19 16:45:04,676:INFO:Adding model into prep_pipe
+2026-11-19 16:45:05,396:INFO:/tmp/mlrun_jv1h2ruh/model_v8Features20_WeightOptimised.pkl saved in current working directory
+2026-11-19 16:45:05,408:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['sex', 'Water(ltrs)',
+                                             'Concentrate mixes', 'Tef straw',
+                                             'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'Humidity',
+                                             'Precipitation', 'Temperature',
+                                             'AgeinMonths', 'ndvi',
+                                             'WindDirection', 'WindSpeed'],
+                                    transformer=SimpleImputer()...
+                                    transformer=OneHotEncoder(cols=['Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition',
+                                                                    'farmType'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames())),
+                ('trained_model',
+                 RandomForestRegressor(max_depth=26,
+                                       max_features=0.569314001498736,
+                                       max_samples=0.6351740864618268,
+                                       min_samples_leaf=3, n_estimators=200,
+                                       n_jobs=24, random_state=42))])
+2026-11-19 16:45:05,408:INFO:save_model() successfully completed......................................
+2026-11-19 16:45:23,356:INFO:Initializing get_config()
+2026-11-19 16:45:23,356:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, variable=X)
+2026-11-19 16:45:23,399:INFO:Variable:  returned as          Country  sex          mainBreed  ...    ndvi WindDirection  WindSpeed
+0       Ethiopia  2.0            Unknown  ...  0.4204    121.500000       1.32
+1       Tanzania  2.0            Unknown  ...  0.5111     91.099998       2.54
+2       Tanzania  2.0  Holstein Friesian  ...  0.5068    124.099998       1.97
+3       Tanzania  2.0  Holstein Friesian  ...  0.6732    107.099998       1.25
+4       Tanzania  2.0  Holstein Friesian  ...  0.7867    107.099998       1.25
+...          ...  ...                ...  ...     ...           ...        ...
+378147  Ethiopia  2.0  Holstein Friesian  ...  0.7439    101.900002       1.75
+378148  Tanzania  2.0             Jersey  ...  0.6403    112.099998       1.95
+378149  Tanzania  2.0  Holstein Friesian  ...  0.4153    112.099998       1.95
+378150  Tanzania  2.0           Ayrshire  ...  0.7553    112.099998       1.95
+378151  Tanzania  2.0  Holstein Friesian  ...  0.6373    112.099998       1.95
+
+[378152 rows x 20 columns]
+2026-11-19 16:45:23,399:INFO:get_config() successfully completed......................................
+2026-11-19 16:45:23,399:INFO:Initializing get_config()
+2026-11-19 16:45:23,400:INFO:get_config(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, variable=fold_groups_param)
+2026-11-19 16:45:23,400:INFO:Variable: fold_ returned as 0         78715
+1         35941
+2         11053
+3         15150
+4         18170
+          ...  
+301853     6533
+301854    26707
+301855     6779
+301856     6599
+301857     6776
+Name: animalId, Length: 301858, dtype: int32
+2026-11-19 16:45:23,400:INFO:get_config() successfully completed......................................
+2026-11-19 16:45:23,477:INFO:Initializing finalize_model()
+2026-11-19 16:45:23,477:INFO:finalize_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=RandomForestRegressor(max_depth=26, max_features=0.569314001498736,
+                      max_samples=0.6351740864618268, min_samples_leaf=3,
+                      n_estimators=200, n_jobs=24, random_state=42), fit_kwargs=None, groups=0           78715
+1           35941
+2           11053
+3           15150
+4           18170
+           ...   
+378147    holdout
+378148    holdout
+378149    holdout
+378150    holdout
+378151    holdout
+Name: animalId, Length: 378152, dtype: object, model_only=False, experiment_custom_tags=None)
+2026-11-19 16:45:23,477:INFO:Finalizing RandomForestRegressor(max_depth=26, max_features=0.569314001498736,
+                      max_samples=0.6351740864618268, min_samples_leaf=3,
+                      n_estimators=200, n_jobs=24, random_state=42)
+2026-11-19 16:45:23,532:INFO:Initializing create_model()
+2026-11-19 16:45:23,532:INFO:create_model(self=<pycaret.regression.oop.RegressionExperiment object at 0x7f37a21fb3d0>, estimator=RandomForestRegressor(max_depth=26, max_features=0.569314001498736,
+                      max_samples=0.6351740864618268, min_samples_leaf=3,
+                      n_estimators=200, n_jobs=24, random_state=42), fold=None, round=4, cross_validation=False, predict=False, fit_kwargs={}, groups=0           78715
+1           35941
+2           11053
+3           15150
+4           18170
+           ...   
+378147    holdout
+378148    holdout
+378149    holdout
+378150    holdout
+378151    holdout
+Name: animalId, Length: 378152, dtype: object, refit=True, probability_threshold=None, experiment_custom_tags=None, verbose=False, system=False, add_to_model_list=False, metrics=None, display=None, model_only=False, return_train_score=False, error_score=0.0, kwargs={})
+2026-11-19 16:45:23,532:INFO:Checking exceptions
+2026-11-19 16:45:23,533:INFO:Importing libraries
+2026-11-19 16:45:23,533:INFO:Copying training dataset
+2026-11-19 16:45:23,548:INFO:Defining folds
+2026-11-19 16:45:23,548:INFO:Declaring metric variables
+2026-11-19 16:45:23,548:INFO:Importing untrained model
+2026-11-19 16:45:23,548:INFO:Declaring custom model
+2026-11-19 16:45:23,549:INFO:Random Forest Regressor Imported successfully
+2026-11-19 16:45:23,551:INFO:Cross validation set to False
+2026-11-19 16:45:23,551:INFO:Fitting Model
+2026-11-19 16:45:39,585:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['sex', 'Water(ltrs)',
+                                             'Concentrate mixes', 'Tef straw',
+                                             'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'Humidity',
+                                             'Precipitation', 'Temperature',
+                                             'AgeinMonths', 'ndvi',
+                                             'WindDirection', 'WindSpeed'],
+                                    transformer=SimpleImputer()...
+                                    transformer=OneHotEncoder(cols=['Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition',
+                                                                    'farmType'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames())),
+                ('actual_estimator',
+                 RandomForestRegressor(max_depth=26,
+                                       max_features=0.569314001498736,
+                                       max_samples=0.6351740864618268,
+                                       min_samples_leaf=3, n_estimators=200,
+                                       n_jobs=24, random_state=42))])
+2026-11-19 16:45:39,585:INFO:create_model() successfully completed......................................
+2026-11-19 16:45:39,800:INFO:_master_model_container: 19
+2026-11-19 16:45:39,801:INFO:_display_container: 12
+2026-11-19 16:45:39,808:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['sex', 'Water(ltrs)',
+                                             'Concentrate mixes', 'Tef straw',
+                                             'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'Humidity',
+                                             'Precipitation', 'Temperature',
+                                             'AgeinMonths', 'ndvi',
+                                             'WindDirection', 'WindSpeed'],
+                                    transformer=SimpleImputer()...
+                                    transformer=OneHotEncoder(cols=['Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition',
+                                                                    'farmType'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames())),
+                ('actual_estimator',
+                 RandomForestRegressor(max_depth=26,
+                                       max_features=0.569314001498736,
+                                       max_samples=0.6351740864618268,
+                                       min_samples_leaf=3, n_estimators=200,
+                                       n_jobs=24, random_state=42))])
+2026-11-19 16:45:39,808:INFO:finalize_model() successfully completed......................................
+2026-11-19 16:45:40,006:INFO:Initializing save_model()
+2026-11-19 16:45:40,006:INFO:save_model(model=Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['sex', 'Water(ltrs)',
+                                             'Concentrate mixes', 'Tef straw',
+                                             'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'Humidity',
+                                             'Precipitation', 'Temperature',
+                                             'AgeinMonths', 'ndvi',
+                                             'WindDirection', 'WindSpeed'],
+                                    transformer=SimpleImputer()...
+                                    transformer=OneHotEncoder(cols=['Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition',
+                                                                    'farmType'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames())),
+                ('actual_estimator',
+                 RandomForestRegressor(max_depth=26,
+                                       max_features=0.569314001498736,
+                                       max_samples=0.6351740864618268,
+                                       min_samples_leaf=3, n_estimators=200,
+                                       n_jobs=24, random_state=42))]), model_name=/tmp/mlrun_jv1h2ruh/final_v8Features20_WeightOptimised, prep_pipe_=Pipeline(memory=FastMemory(location=/tmp/joblib),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['sex', 'Water(ltrs)',
+                                             'Concentrate mixes', 'Tef straw',
+                                             'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'Humidity',
+                                             'Precipitation', 'Temperature',
+                                             'AgeinMonths', 'ndvi',
+                                             'WindDirection', 'WindSpeed'],
+                                    transformer=Simp...
+                                    transformer=SimpleImputer(strategy='most_frequent'))),
+                ('onehot_encoding',
+                 TransformerWrapper(include=['Country', 'mainBreed',
+                                             'breedComposition', 'farmType'],
+                                    transformer=OneHotEncoder(cols=['Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition',
+                                                                    'farmType'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames()))]), verbose=True, use_case=MLUsecase.REGRESSION, kwargs={})
+2026-11-19 16:45:40,006:INFO:Adding model into prep_pipe
+2026-11-19 16:45:40,006:WARNING:Only Model saved as it was a pipeline.
+2026-11-19 16:45:40,639:INFO:/tmp/mlrun_jv1h2ruh/final_v8Features20_WeightOptimised.pkl saved in current working directory
+2026-11-19 16:45:40,648:INFO:Pipeline(memory=Memory(location=None),
+         steps=[('numerical_imputer',
+                 TransformerWrapper(include=['sex', 'Water(ltrs)',
+                                             'Concentrate mixes', 'Tef straw',
+                                             'Wheat bran/Furshika',
+                                             'Wheatshort/Furshikelo',
+                                             'Maize stover', 'Wheat straw',
+                                             'Maize Middling', 'Humidity',
+                                             'Precipitation', 'Temperature',
+                                             'AgeinMonths', 'ndvi',
+                                             'WindDirection', 'WindSpeed'],
+                                    transformer=SimpleImputer()...
+                                    transformer=OneHotEncoder(cols=['Country',
+                                                                    'mainBreed',
+                                                                    'breedComposition',
+                                                                    'farmType'],
+                                                              handle_missing='return_nan',
+                                                              use_cat_names=True))),
+                ('clean_column_names',
+                 TransformerWrapper(transformer=CleanColumnNames())),
+                ('actual_estimator',
+                 RandomForestRegressor(max_depth=26,
+                                       max_features=0.569314001498736,
+                                       max_samples=0.6351740864618268,
+                                       min_samples_leaf=3, n_estimators=200,
+                                       n_jobs=24, random_state=42))])
+2026-11-19 16:45:40,648:INFO:save_model() successfully completed......................................

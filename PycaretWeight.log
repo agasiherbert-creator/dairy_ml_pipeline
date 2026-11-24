@@ -1,0 +1,198 @@
+nohup: ignoring input
+Index(['eventDate', 'animalId', 'countryId', '524', '528', 'Concentrate mixes',
+       'Tef straw', 'Wheat bran/Furshika', 'Wheatshort/Furshikelo',
+       'Maize stover', 'Wheat straw', 'Maize Middling'],
+      dtype='object')
+                    Description             Value
+0                    Session id                42
+1                        Target        Weight(cm)
+2                   Target type        Regression
+3           Original data shape      (378152, 22)
+4        Transformed data shape      (378152, 39)
+5   Transformed train set shape      (301858, 39)
+6    Transformed test set shape       (76294, 39)
+7               Ignore features                 1
+8              Numeric features                16
+9          Categorical features                 4
+10                   Preprocess              True
+11              Imputation type            simple
+12           Numeric imputation              mean
+13       Categorical imputation              mode
+14     Maximum one-hot encoding                25
+15              Encoding method              None
+16               Fold Generator        GroupKFold
+17                  Fold Number                 5
+18                     CPU Jobs                24
+19                      Use GPU             False
+20               Log Experiment             False
+21              Experiment Name  reg-default-name
+22                          USI              d249
+Running PyCaret baseline model comparison...
+Processing:   0%|          | 0/84 [00:00<?, ?it/s]Processing:   4%|▎         | 3/84 [00:00<00:02, 28.62it/s]Processing:   7%|▋         | 6/84 [00:05<01:16,  1.02it/s]Processing:  10%|▉         | 8/84 [00:05<00:52,  1.44it/s]Processing:  11%|█         | 9/84 [00:09<01:38,  1.31s/it]Processing:  13%|█▎        | 11/84 [00:09<01:03,  1.14it/s]Processing:  15%|█▌        | 13/84 [00:12<01:23,  1.18s/it]Processing:  18%|█▊        | 15/84 [00:13<00:57,  1.20it/s]Processing:  20%|██        | 17/84 [00:16<01:18,  1.17s/it]Processing:  23%|██▎       | 19/84 [00:17<00:54,  1.18it/s]Processing:  25%|██▌       | 21/84 [00:20<01:10,  1.11s/it]Processing:  27%|██▋       | 23/84 [00:20<00:49,  1.23it/s]Processing:  30%|██▉       | 25/84 [00:22<00:50,  1.16it/s]Processing:  32%|███▏      | 27/84 [00:23<00:36,  1.57it/s]Processing:  35%|███▍      | 29/84 [00:25<00:41,  1.34it/s]Processing:  37%|███▋      | 31/84 [00:25<00:30,  1.76it/s]Processing:  39%|███▉      | 33/84 [00:28<00:41,  1.22it/s]Processing:  42%|████▏     | 35/84 [00:28<00:30,  1.63it/s]Processing:  44%|████▍     | 37/84 [00:31<00:44,  1.06it/s]Processing:  46%|████▋     | 39/84 [00:32<00:31,  1.43it/s]Processing:  49%|████▉     | 41/84 [00:40<01:11,  1.67s/it]Processing:  51%|█████     | 43/84 [00:40<00:49,  1.21s/it]Processing:  54%|█████▎    | 45/84 [02:00<08:22, 12.90s/it]Processing:  56%|█████▌    | 47/84 [02:00<05:35,  9.06s/it]Processing:  58%|█████▊    | 49/84 [02:05<04:07,  7.06s/it]Processing:  61%|██████    | 51/84 [02:05<02:44,  4.98s/it]Processing:  63%|██████▎   | 53/84 [03:17<07:21, 14.23s/it]Processing:  65%|██████▌   | 55/84 [03:17<04:50, 10.00s/it]Processing:  68%|██████▊   | 57/84 [04:02<06:08, 13.67s/it]Processing:  70%|███████   | 59/84 [04:02<04:00,  9.61s/it]Processing:  73%|███████▎  | 61/84 [04:34<04:25, 11.56s/it]Processing:  75%|███████▌  | 63/84 [04:35<02:50,  8.14s/it]Processing:  77%|███████▋  | 65/84 [05:24<04:10, 13.19s/it]Processing:  80%|███████▉  | 67/84 [05:25<02:37,  9.27s/it]Processing:  82%|████████▏ | 69/84 [19:51<34:06, 136.45s/it]Processing:  85%|████████▍ | 71/84 [19:51<20:42, 95.56s/it] Processing:  87%|████████▋ | 73/84 [19:56<12:22, 67.52s/it]Processing:  89%|████████▉ | 75/84 [19:56<07:05, 47.30s/it]Processing:  92%|█████████▏| 77/84 [20:16<04:12, 36.14s/it]Processing:  93%|█████████▎| 78/84 [20:28<03:11, 31.94s/it]Processing:  94%|█████████▍| 79/84 [20:30<02:09, 25.84s/it]Processing:  95%|█████████▌| 80/84 [21:04<01:50, 27.55s/it]Processing:  96%|█████████▋| 81/84 [22:03<01:45, 35.16s/it]Processing:  98%|█████████▊| 82/84 [22:08<00:54, 27.47s/it]Processing:  99%|█████████▉| 83/84 [22:10<00:20, 20.62s/it]Processing: 100%|██████████| 84/84 [22:12<00:00, 15.48s/it]                                                                                               Model           MAE           MSE  \
+rf                Random Forest Regressor  5.748700e+00  6.922170e+01   
+et                  Extra Trees Regressor  6.052900e+00  7.776590e+01   
+knn                 K Neighbors Regressor  6.455800e+00  8.551460e+01   
+lightgbm  Light Gradient Boosting Machine  6.919600e+00  8.703290e+01   
+gbr           Gradient Boosting Regressor  7.979500e+00  1.104495e+02   
+dt                Decision Tree Regressor  7.266900e+00  1.181378e+02   
+ridge                    Ridge Regression  9.121200e+00  1.405991e+02   
+lr                      Linear Regression  9.121200e+00  1.406055e+02   
+br                         Bayesian Ridge  9.121400e+00  1.406071e+02   
+huber                     Huber Regressor  9.709500e+00  1.569593e+02   
+ada                    AdaBoost Regressor  1.007440e+01  1.615156e+02   
+lasso                    Lasso Regression  9.939000e+00  1.635087e+02   
+llar         Lasso Least Angle Regression  9.939000e+00  1.635091e+02   
+en                            Elastic Net  9.998300e+00  1.660020e+02   
+omp           Orthogonal Matching Pursuit  1.031170e+01  1.761842e+02   
+dummy                     Dummy Regressor  1.081740e+01  1.889107e+02   
+par          Passive Aggressive Regressor  1.304700e+01  2.677523e+02   
+lar                Least Angle Regression  1.770572e+13  3.154362e+31   
+
+                  RMSE            R2   RMSLE          MAPE  TT (Sec)  
+rf        8.319800e+00  6.333000e-01  0.0512  3.540000e-02    14.326  
+et        8.818400e+00  5.880000e-01  0.0543  3.720000e-02     8.884  
+knn       9.247200e+00  5.469000e-01  0.0567  3.960000e-02    16.058  
+lightgbm  9.328800e+00  5.389000e-01  0.0573  4.250000e-02   173.276  
+gbr       1.050930e+01  4.150000e-01  0.0644  4.900000e-02     9.982  
+dt        1.086910e+01  3.742000e-01  0.0671  4.470000e-02     0.962  
+ridge     1.185720e+01  2.553000e-01  0.0727  5.610000e-02     0.700  
+lr        1.185740e+01  2.552000e-01  0.0727  5.610000e-02     0.984  
+br        1.185750e+01  2.552000e-01  0.0727  5.610000e-02     0.562  
+huber     1.252610e+01  1.688000e-01  0.0767  5.970000e-02     1.576  
+ada       1.270770e+01  1.447000e-01  0.0770  6.090000e-02     6.442  
+lasso     1.278680e+01  1.340000e-01  0.0781  6.100000e-02     0.744  
+llar      1.278690e+01  1.340000e-01  0.0781  6.100000e-02     0.382  
+en        1.288400e+01  1.207000e-01  0.0786  6.140000e-02     0.754  
+omp       1.327320e+01  6.680000e-02  0.0809  6.320000e-02     0.402  
+dummy     1.374410e+01 -5.000000e-04  0.0838  6.640000e-02     0.844  
+par       1.604420e+01 -4.151000e-01  0.0986  7.790000e-02     0.688  
+lar       2.511717e+15 -1.666724e+29  2.0211  1.254383e+11     0.686  
+                     Model     MAE      MSE    RMSE      R2   RMSLE    MAPE
+0  Random Forest Regressor  5.6543  68.1839  8.2574  0.6378  0.0511  0.0348
+                   Model     MAE      MSE    RMSE      R2   RMSLE    MAPE
+0  Extra Trees Regressor  5.9608  76.8568  8.7668  0.5918  0.0542  0.0367
+                   Model     MAE      MSE    RMSE      R2   RMSLE    MAPE
+0  K Neighbors Regressor  6.4082  85.5728  9.2506  0.5455  0.0569  0.0394
+                             Model    MAE      MSE  ...      R2  RMSLE   MAPE
+0  Light Gradient Boosting Machine  6.834  85.6496  ...  0.5451  0.057  0.042
+
+[1 rows x 7 columns]
+                         Model     MAE       MSE  ...      R2  RMSLE    MAPE
+0  Gradient Boosting Regressor  7.8996  109.0504  ...  0.4208  0.064  0.0485
+
+[1 rows x 7 columns]
+                     Model     MAE       MSE     RMSE      R2   RMSLE    MAPE
+0  Decision Tree Regressor  7.1761  116.0227  10.7714  0.3838  0.0668  0.0442
+              Model     MAE       MSE     RMSE      R2   RMSLE    MAPE
+0  Ridge Regression  9.0527  139.2509  11.8005  0.2604  0.0724  0.0556
+               Model    MAE       MSE     RMSE      R2   RMSLE    MAPE
+0  Linear Regression  9.053  139.3513  11.8047  0.2598  0.0724  0.0556
+Optuna search (30 trials, 24 cores)...
+🏃 View run trial_000 at: http://localhost:5000/#/experiments/4/runs/3603f4b8acf24c84a8db11077cb83dc0
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 000  r2=0.5153  best=0.5153
+🏃 View run trial_001 at: http://localhost:5000/#/experiments/4/runs/0f7bf89da2b4449f8fafe75ad9f12612
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 001  r2=0.4673  best=0.5153
+🏃 View run trial_002 at: http://localhost:5000/#/experiments/4/runs/aacc1a557b2745c0b2794497879b7c4f
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 002  r2=0.4993  best=0.5153
+🏃 View run trial_003 at: http://localhost:5000/#/experiments/4/runs/a646963b396c4807a77f472ef8b98bb1
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 003  r2=0.5384  best=0.5384
+🏃 View run trial_004 at: http://localhost:5000/#/experiments/4/runs/cb89536109ae4987ae69da10bf31b3f2
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 004  r2=0.5236  best=0.5384
+🏃 View run trial_005 at: http://localhost:5000/#/experiments/4/runs/2e3e9759730c4408bd4d3d2159c60927
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 005  r2=0.5153  best=0.5384
+🏃 View run trial_006 at: http://localhost:5000/#/experiments/4/runs/7fbb155242d54fd2ac7a35b7c1546fb3
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 006  r2=0.5223  best=0.5384
+🏃 View run trial_007 at: http://localhost:5000/#/experiments/4/runs/68e493743f5f4629babba29fa86b97ef
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 007  r2=0.5718  best=0.5718
+🏃 View run trial_008 at: http://localhost:5000/#/experiments/4/runs/85ba9578f4fc4f59b82c7bcb19bbc29c
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 008  r2=0.5768  best=0.5768
+🏃 View run trial_009 at: http://localhost:5000/#/experiments/4/runs/0b83810200a147bd94e31bbb4e4c04f9
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 009  r2=0.5384  best=0.5768
+🏃 View run trial_010 at: http://localhost:5000/#/experiments/4/runs/2771763082ba4fef81e0051dd0b01d9b
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 010  r2=0.5853  best=0.5853
+🏃 View run trial_011 at: http://localhost:5000/#/experiments/4/runs/3a40f74d907e41749bef2d0a64e9abcc
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 011  r2=0.5910  best=0.5910
+🏃 View run trial_012 at: http://localhost:5000/#/experiments/4/runs/1923077ec85c43dd9c915ae2158cd2cf
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 012  r2=0.5864  best=0.5910
+🏃 View run trial_013 at: http://localhost:5000/#/experiments/4/runs/c53ec4cc1a38454588d5366f71334d88
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 013  r2=0.5837  best=0.5910
+🏃 View run trial_014 at: http://localhost:5000/#/experiments/4/runs/edff173badc7422689096a5d097b0ec7
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 014  r2=0.5889  best=0.5910
+🏃 View run trial_015 at: http://localhost:5000/#/experiments/4/runs/debbfb5025634a508ed3b11df4a792a8
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 015  r2=0.5929  best=0.5929
+🏃 View run trial_016 at: http://localhost:5000/#/experiments/4/runs/56c6744ff39f4c2a9f79af86b625f889
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 016  r2=0.5907  best=0.5929
+🏃 View run trial_017 at: http://localhost:5000/#/experiments/4/runs/2a20b25757fd4d159e081bacb516b7c2
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 017  r2=0.5752  best=0.5929
+🏃 View run trial_018 at: http://localhost:5000/#/experiments/4/runs/4a6b42708caa4b4d8c4ac90cbca000f0
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 018  r2=0.5668  best=0.5929
+🏃 View run trial_019 at: http://localhost:5000/#/experiments/4/runs/9394e06dc74743019f514a86b019a25a
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 019  r2=0.5932  best=0.5932
+🏃 View run trial_020 at: http://localhost:5000/#/experiments/4/runs/b5f24b58a8c34bc69fd93cf771581c1d
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 020  r2=0.5918  best=0.5932
+🏃 View run trial_021 at: http://localhost:5000/#/experiments/4/runs/5aa3800e84d544669bd7e306b395c341
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 021  r2=0.5924  best=0.5932
+🏃 View run trial_022 at: http://localhost:5000/#/experiments/4/runs/d053ac548df74698820e81bf66852316
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 022  r2=0.5930  best=0.5932
+🏃 View run trial_023 at: http://localhost:5000/#/experiments/4/runs/947c0f979f24410fa8e68ce6716f5efc
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 023  r2=0.5945  best=0.5945
+🏃 View run trial_024 at: http://localhost:5000/#/experiments/4/runs/6e65cf47ccdf42d8bc721b5fc11d6da8
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 024  r2=0.5934  best=0.5945
+🏃 View run trial_025 at: http://localhost:5000/#/experiments/4/runs/0970a2857f704e97b96bee716a29b990
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 025  r2=0.5936  best=0.5945
+🏃 View run trial_026 at: http://localhost:5000/#/experiments/4/runs/84708d80b1434068a53f56b898232f28
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 026  r2=0.5928  best=0.5945
+🏃 View run trial_027 at: http://localhost:5000/#/experiments/4/runs/dc764fcc45504781a8f742634a24a91c
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 027  r2=0.5937  best=0.5945
+🏃 View run trial_028 at: http://localhost:5000/#/experiments/4/runs/3629542fcc614a2b9067146f85480157
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 028  r2=0.4881  best=0.5945
+🏃 View run trial_029 at: http://localhost:5000/#/experiments/4/runs/a1d953d6c3d642c4a515e3de54304faa
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+  trial 029  r2=0.5924  best=0.5945
+Fitting final model with best params...
+Processing:   0%|          | 0/4 [00:00<?, ?it/s]Processing:  25%|██▌       | 1/4 [00:00<00:00,  7.56it/s]Processing:  75%|███████▌  | 3/4 [00:56<00:20, 20.77s/it]Processing: 100%|██████████| 4/4 [01:10<00:00, 18.44s/it]                                                         2026/11/19 16:45:06 WARNING mlflow.models.model: `artifact_path` is deprecated. Please use `name` instead.
+         MAE      MSE    RMSE      R2   RMSLE    MAPE
+Fold                                                 
+0     5.6155  64.7251  8.0452  0.6580  0.0499  0.0347
+1     5.6821  66.5807  8.1597  0.6428  0.0502  0.0349
+2     5.6068  64.5876  8.0366  0.6507  0.0494  0.0344
+3     5.7033  66.2043  8.1366  0.6555  0.0502  0.0351
+4     5.5962  63.9364  7.9960  0.6658  0.0492  0.0344
+Mean  5.6408  65.2068  8.0748  0.6546  0.0498  0.0347
+Std   0.0434   1.0112  0.0626  0.0076  0.0004  0.0003
+                     Model     MAE      MSE    RMSE      R2   RMSLE    MAPE
+0  Random Forest Regressor  5.5569  64.2983  8.0186  0.6585  0.0496  0.0342
+Transformation Pipeline and Model Successfully Saved
+Transformation Pipeline and Model Successfully Saved
+🏃 View run v8Features20_WeightOptimised at: http://localhost:5000/#/experiments/4/runs/b2f6dfdb30e2419aba9b61e7fac991f1
+🧪 View experiment at: http://localhost:5000/#/experiments/4
+Finished run 'v8Features20_WeightOptimised' (dropped 190594 rows)

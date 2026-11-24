@@ -1,0 +1,134 @@
+nohup: ignoring input
+                    Description             Value
+0                    Session id                42
+1                        Target         TotalMilk
+2                   Target type        Regression
+3           Original data shape      (369791, 22)
+4        Transformed data shape      (369791, 40)
+5   Transformed train set shape      (297072, 40)
+6    Transformed test set shape       (72719, 40)
+7               Ignore features                 1
+8              Numeric features                16
+9          Categorical features                 4
+10                   Preprocess              True
+11              Imputation type            simple
+12           Numeric imputation              mean
+13       Categorical imputation              mode
+14     Maximum one-hot encoding                25
+15              Encoding method              None
+16               Fold Generator        GroupKFold
+17                  Fold Number                 5
+18                     CPU Jobs                24
+19                      Use GPU             False
+20               Log Experiment             False
+21              Experiment Name  reg-default-name
+22                          USI              902e
+Optuna search (30 trials, 24 cores)...
+🏃 View run trial_000 at: http://localhost:5000/#/experiments/2/runs/49aa7a6cbfd84fbc8a94a63367f0bf71
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 000  r2=0.4833  best=0.4833
+🏃 View run trial_001 at: http://localhost:5000/#/experiments/2/runs/7814b3915efe47c99de6ac49232a226c
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 001  r2=0.4467  best=0.4833
+🏃 View run trial_002 at: http://localhost:5000/#/experiments/2/runs/437ea95840944c1ebc7de917bddf80af
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 002  r2=0.4670  best=0.4833
+🏃 View run trial_003 at: http://localhost:5000/#/experiments/2/runs/61bef97f222245bfafc75c236f32ad85
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 003  r2=0.5041  best=0.5041
+🏃 View run trial_004 at: http://localhost:5000/#/experiments/2/runs/5ac74a377eb746da93b8c94036043778
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 004  r2=0.4931  best=0.5041
+🏃 View run trial_005 at: http://localhost:5000/#/experiments/2/runs/d5dba8682f97493596c24087cb21f977
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 005  r2=0.4881  best=0.5041
+🏃 View run trial_006 at: http://localhost:5000/#/experiments/2/runs/7f0553de22814bf9aeb75e8c3ea81bd9
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 006  r2=0.4988  best=0.5041
+🏃 View run trial_007 at: http://localhost:5000/#/experiments/2/runs/79ddbf0efee24e01ac6ff522b9aabc1c
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 007  r2=0.5326  best=0.5326
+🏃 View run trial_008 at: http://localhost:5000/#/experiments/2/runs/91645694492646a385c42978eac82dd4
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 008  r2=0.5363  best=0.5363
+🏃 View run trial_009 at: http://localhost:5000/#/experiments/2/runs/cbbf6711f4674158aeedbb00a36502d8
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 009  r2=0.5045  best=0.5363
+🏃 View run trial_010 at: http://localhost:5000/#/experiments/2/runs/c20b2d242c5d4b1b861debd672ec2365
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 010  r2=0.5400  best=0.5400
+🏃 View run trial_011 at: http://localhost:5000/#/experiments/2/runs/dd6b9050f48b413a85ed68bdf4dc79d8
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 011  r2=0.5446  best=0.5446
+🏃 View run trial_012 at: http://localhost:5000/#/experiments/2/runs/74340dbed41240399d9b8620ea2c2304
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 012  r2=0.5409  best=0.5446
+🏃 View run trial_013 at: http://localhost:5000/#/experiments/2/runs/01f933e4c779430fa960d55a4ec1276a
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 013  r2=0.5375  best=0.5446
+🏃 View run trial_014 at: http://localhost:5000/#/experiments/2/runs/78cd18d4cdd8492f8ba73ab613137aaf
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 014  r2=0.5431  best=0.5446
+🏃 View run trial_015 at: http://localhost:5000/#/experiments/2/runs/c5c3559e5b174d19a61777b893bcf0d6
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 015  r2=0.5466  best=0.5466
+🏃 View run trial_016 at: http://localhost:5000/#/experiments/2/runs/a2c1d331a24a407eac1fc495d6a3b705
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 016  r2=0.5455  best=0.5466
+🏃 View run trial_017 at: http://localhost:5000/#/experiments/2/runs/52eaa727b5ed42c78402bff92cb32a73
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 017  r2=0.5445  best=0.5466
+🏃 View run trial_018 at: http://localhost:5000/#/experiments/2/runs/4fceee9165bb4760b05aeccb8e301dc0
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 018  r2=0.5280  best=0.5466
+🏃 View run trial_019 at: http://localhost:5000/#/experiments/2/runs/59dc123ced8b48f19241b9b85a9fea74
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 019  r2=0.5405  best=0.5466
+🏃 View run trial_020 at: http://localhost:5000/#/experiments/2/runs/88add7e0e7444885b944f508143d85cf
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 020  r2=0.5327  best=0.5466
+🏃 View run trial_021 at: http://localhost:5000/#/experiments/2/runs/63b8d46f38394ff798588dccf827f76b
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 021  r2=0.5441  best=0.5466
+🏃 View run trial_022 at: http://localhost:5000/#/experiments/2/runs/2897a78d60c345ca980cae69ed9b00bf
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 022  r2=0.5281  best=0.5466
+🏃 View run trial_023 at: http://localhost:5000/#/experiments/2/runs/dc9b453a089d4891a1319e80336ee4f8
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 023  r2=0.5442  best=0.5466
+🏃 View run trial_024 at: http://localhost:5000/#/experiments/2/runs/c5b1eba9f17d4929b3c15195b979e954
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 024  r2=0.5436  best=0.5466
+🏃 View run trial_025 at: http://localhost:5000/#/experiments/2/runs/51105ccf52ff4fc0abc3bb2529e7acd7
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 025  r2=0.5477  best=0.5477
+🏃 View run trial_026 at: http://localhost:5000/#/experiments/2/runs/65ade91506e747e8a9362d9b2586a351
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 026  r2=0.5475  best=0.5477
+🏃 View run trial_027 at: http://localhost:5000/#/experiments/2/runs/f762d9a31c914bde855583dfaba076b5
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 027  r2=0.5463  best=0.5477
+🏃 View run trial_028 at: http://localhost:5000/#/experiments/2/runs/b1eda98d4b4a40b0854d5fc8742077de
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 028  r2=0.4585  best=0.5477
+🏃 View run trial_029 at: http://localhost:5000/#/experiments/2/runs/b56b4fbebbaf44cfb03bb240f144a937
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+  trial 029  r2=0.5445  best=0.5477
+Fitting final model with best params...
+Processing:   0%|          | 0/4 [00:00<?, ?it/s]Processing:  25%|██▌       | 1/4 [00:00<00:00,  9.96it/s]Processing:  75%|███████▌  | 3/4 [01:16<00:28, 28.25s/it]Processing: 100%|██████████| 4/4 [01:34<00:00, 24.92s/it]                                                         2026/11/19 16:42:50 WARNING mlflow.models.model: `artifact_path` is deprecated. Please use `name` instead.
+         MAE     MSE    RMSE      R2   RMSLE    MAPE
+Fold                                                
+0     1.9950  7.9626  2.8218  0.6025  0.3129  0.3195
+1     2.0236  8.0021  2.8288  0.5988  0.3146  0.3228
+2     2.0151  8.1606  2.8567  0.5958  0.3122  0.3166
+3     2.0099  7.9539  2.8203  0.6050  0.3150  0.3254
+4     1.9898  7.6935  2.7737  0.6138  0.3095  0.3174
+Mean  2.0067  7.9545  2.8203  0.6032  0.3128  0.3203
+Std   0.0126  0.1503  0.0267  0.0062  0.0020  0.0033
+                     Model     MAE    MSE    RMSE      R2  RMSLE    MAPE
+0  Random Forest Regressor  1.9561  7.526  2.7434  0.6139  0.308  0.3144
+Transformation Pipeline and Model Successfully Saved
+Transformation Pipeline and Model Successfully Saved
+🏃 View run v6Features_20MilkOptimised at: http://localhost:5000/#/experiments/2/runs/c704ac02a6974e2a9838b38456fe9ebe
+🧪 View experiment at: http://localhost:5000/#/experiments/2
+Finished run 'v6Features_20MilkOptimised' (dropped 1125516 rows)
