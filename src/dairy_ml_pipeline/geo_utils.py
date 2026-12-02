@@ -53,7 +53,7 @@ def nearest_station_surface(wtree, point):
     return (wtree["tuples"][j], float(dist_rad[0, 0] * R_EARTH_KM))
 
 
-def extract_ndvi_coordinates(hdf_folder="/data/hagasi_userdata/NDVI/UpNDVI"):
+def extract_ndvi_coordinates(hdf_folder="/data/NDVI/"):
     """Read the first HDF file in hdf_folder and return WGS84 coordinates + NDVI values."""
     hdf_files = glob.glob(os.path.join(hdf_folder, "*.hdf"))
     if not hdf_files:
