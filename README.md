@@ -1,6 +1,7 @@
 # East African Dairy ML & Visualization Pipeline
 
-Unified, DRY (Don't Repeat Yourself) repository for modeling milk yield and heart girth/weight across East Africa (Tanzania, Kenya, Ethiopia, Uganda).
+## Description
+Meeting Africa's growing demand for protein-rich foods requires substantial improvements in livestock productivity under increasingly challenging climatic conditions. Here, we combine routinely collected livestock records with environmental data to unravel and predict dairy cattle performance. By capturing interactions among genetic, nutritional and climatic factors, this framework provides a scalable, cost-effective tool to support farmer decision-making, climate-resilient breeding and sustainable intensification of African dairy systems.
 
 ## Repository Structure
 
