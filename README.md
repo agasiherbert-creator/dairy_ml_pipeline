@@ -5,7 +5,7 @@ Unified, DRY (Don't Repeat Yourself) repository for modeling milk yield and hear
 ## Repository Structure
 
 ```text
-dairy_ml_pipeline_clean/
+dairy_ml_pipeline/
 ├── .gitignore
 ├── pyproject.toml
 ├── README.md
@@ -24,12 +24,12 @@ dairy_ml_pipeline_clean/
 
 ## Installation & Git Setup
 
-1. **Initialize Git**:
+1. **Clone the repository and create a virtual environment**:
    ```bash
-   git init
-   git add .
-   git commit -m "Initial commit: Clean modular dairy ML pipeline"
-   ```
+   git clone https://github.com/agasiherbert-creator/dairy_ml_pipeline.git
+   cd dairy_ml_pipeline
+   python -m venv .venv
+   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
 
 2. **Install Package Locally (Editable Mode)**:
    ```bash
