@@ -43,3 +43,15 @@ dairy_ml_pipeline/
    python run_weight.py
    python run_plots.py
    ```
+
+
+4. **Pipeline workflow**:
+
+This pipeline represents the proceeses used in developement of the milk and heart girth model.
+![An old rock in the desert](src/Images/tube_map.svg)
+
+5. **Copyright**
+
+This project is licensed under the MIT License. See the LICENSE file for details.
+
+

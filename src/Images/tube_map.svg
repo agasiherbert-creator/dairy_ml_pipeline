@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="1570" viewBox="0 0 680 1570">
+<title>Modelling workflow tube map</title>
+<rect width="680" height="1570" fill="#FFFFFF"/>
+<path d="M250 40 L250 80 L320 150" fill="none" stroke="#1D9E75" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M390 40 L390 80 L320 150" fill="none" stroke="#BA7517" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 150 L320 320" fill="none" stroke="#378ADD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 320 L230 410 L230 880 L320 970" fill="none" stroke="#D85A30" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 320 L410 410 L410 880 L320 970" fill="none" stroke="#7F77DD" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 970 L320 1245" fill="none" stroke="#888780" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 1245 L320 1383" fill="none" stroke="#639922" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M320 1383 L320 1521" fill="none" stroke="#D4537E" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="250" cy="40" r="6" fill="#FFFFFF" stroke="#1D9E75" stroke-width="3"/>
+<circle cx="390" cy="40" r="6" fill="#FFFFFF" stroke="#BA7517" stroke-width="3"/>
+<circle cx="320" cy="180" r="6" fill="#FFFFFF" stroke="#378ADD" stroke-width="3"/>
+<circle cx="320" cy="230" r="6" fill="#FFFFFF" stroke="#378ADD" stroke-width="3"/>
+<circle cx="320" cy="280" r="6" fill="#FFFFFF" stroke="#378ADD" stroke-width="3"/>
+<circle cx="230" cy="430" r="6" fill="#FFFFFF" stroke="#D85A30" stroke-width="3"/>
+<circle cx="230" cy="480" r="6" fill="#FFFFFF" stroke="#D85A30" stroke-width="3"/>
+<circle cx="230" cy="535" r="6" fill="#FFFFFF" stroke="#D85A30" stroke-width="3"/>
+<circle cx="230" cy="590" r="6" fill="#FFFFFF" stroke="#D85A30" stroke-width="3"/>
+<circle cx="230" cy="645" r="6" fill="#FFFFFF" stroke="#D85A30" stroke-width="3"/>
+<circle cx="230" cy="700" r="6" fill="#FFFFFF" stroke="#D85A30" stroke-width="3"/>
+<circle cx="230" cy="760" r="6" fill="#FFFFFF" stroke="#D85A30" stroke-width="3"/>
+<circle cx="230" cy="830" r="6" fill="#FFFFFF" stroke="#D85A30" stroke-width="3"/>
+<circle cx="410" cy="430" r="6" fill="#FFFFFF" stroke="#7F77DD" stroke-width="3"/>
+<circle cx="410" cy="480" r="6" fill="#FFFFFF" stroke="#7F77DD" stroke-width="3"/>
+<circle cx="410" cy="535" r="6" fill="#FFFFFF" stroke="#7F77DD" stroke-width="3"/>
+<circle cx="410" cy="590" r="6" fill="#FFFFFF" stroke="#7F77DD" stroke-width="3"/>
+<circle cx="410" cy="645" r="6" fill="#FFFFFF" stroke="#7F77DD" stroke-width="3"/>
+<circle cx="410" cy="700" r="6" fill="#FFFFFF" stroke="#7F77DD" stroke-width="3"/>
+<circle cx="410" cy="760" r="6" fill="#FFFFFF" stroke="#7F77DD" stroke-width="3"/>
+<circle cx="410" cy="830" r="6" fill="#FFFFFF" stroke="#7F77DD" stroke-width="3"/>
+<circle cx="320" cy="1010" r="6" fill="#FFFFFF" stroke="#888780" stroke-width="3"/>
+<circle cx="320" cy="1075" r="6" fill="#FFFFFF" stroke="#888780" stroke-width="3"/>
+<circle cx="320" cy="1140" r="6" fill="#FFFFFF" stroke="#888780" stroke-width="3"/>
+<circle cx="320" cy="1195" r="6" fill="#FFFFFF" stroke="#888780" stroke-width="3"/>
+<circle cx="320" cy="1245" r="6" fill="#FFFFFF" stroke="#888780" stroke-width="3"/>
+<circle cx="320" cy="1291" r="6" fill="#FFFFFF" stroke="#639922" stroke-width="3"/>
+<circle cx="320" cy="1337" r="6" fill="#FFFFFF" stroke="#639922" stroke-width="3"/>
+<circle cx="320" cy="1383" r="6" fill="#FFFFFF" stroke="#639922" stroke-width="3"/>
+<circle cx="320" cy="1429" r="6" fill="#FFFFFF" stroke="#D4537E" stroke-width="3"/>
+<circle cx="320" cy="1475" r="6" fill="#FFFFFF" stroke="#D4537E" stroke-width="3"/>
+<circle cx="320" cy="1521" r="8" fill="#FFFFFF" stroke="#D4537E" stroke-width="3"/>
+<circle cx="320" cy="150" r="9" fill="#FFFFFF" stroke="#2C2C2A" stroke-width="3"/>
+<circle cx="320" cy="320" r="9" fill="#FFFFFF" stroke="#2C2C2A" stroke-width="3"/>
+<circle cx="320" cy="970" r="9" fill="#FFFFFF" stroke="#2C2C2A" stroke-width="3"/>
+<circle cx="320" cy="1245" r="9" fill="#FFFFFF" stroke="#2C2C2A" stroke-width="3"/>
+<circle cx="320" cy="1383" r="9" fill="#FFFFFF" stroke="#2C2C2A" stroke-width="3"/>
+<text x="234" y="31.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">A. Primary source</text>
+<text x="234" y="48.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">AADGG</text>
+<text x="406" y="31.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">B. External source</text>
+<text x="406" y="48.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">NASA NDVI and weather</text>
+<text x="336" y="180.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Spatial filters</text>
+<text x="336" y="230.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Temporal aggregation</text>
+<text x="336" y="280.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Filtering and transformation</text>
+<text x="214" y="421.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">4a. PyCaret setup</text>
+<text x="214" y="438.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Milk production model</text>
+<text x="214" y="471.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Split by animal</text>
+<text x="214" y="488.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">80% train, 20% held-out</text>
+<text x="214" y="526.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Group 5-fold CV</text>
+<text x="214" y="543.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Animal ID used only for groups</text>
+<text x="214" y="581.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Impute, no scaling</text>
+<text x="214" y="598.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Drop one of each pair, r &gt; 0.8</text>
+<text x="214" y="645.0" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Target: milk (litres)</text>
+<text x="214" y="691.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Animal features</text>
+<text x="214" y="708.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Lactation week, breed, age</text>
+<text x="214" y="743.0" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Farm features</text>
+<text x="214" y="760.0" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Nutrition</text>
+<text x="214" y="777.0" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Location</text>
+<text x="214" y="804.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Environment features</text>
+<text x="214" y="821.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Temperature, humidity,</text>
+<text x="214" y="838.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">soil surface wetness,</text>
+<text x="214" y="855.5" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">precipitation, wind, NDVI</text>
+<text x="426" y="421.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">4b. PyCaret setup</text>
+<text x="426" y="438.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Animal weight model</text>
+<text x="426" y="471.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Split by animal</text>
+<text x="426" y="488.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">80% train, 20% held-out</text>
+<text x="426" y="526.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Group 5-fold CV</text>
+<text x="426" y="543.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Animal ID used only for groups</text>
+<text x="426" y="581.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Impute, no scaling</text>
+<text x="426" y="598.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Drop one of each pair, r &gt; 0.8</text>
+<text x="426" y="645.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Target: heart girth (cm)</text>
+<text x="426" y="691.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Animal features</text>
+<text x="426" y="708.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Sex, breed, age</text>
+<text x="426" y="743.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Farm features</text>
+<text x="426" y="760.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Nutrition</text>
+<text x="426" y="777.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Location</text>
+<text x="426" y="804.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Environment features</text>
+<text x="426" y="821.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Temperature, humidity,</text>
+<text x="426" y="838.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">soil surface wetness,</text>
+<text x="426" y="855.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">precipitation, wind, NDVI</text>
+<text x="336" y="993.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Baseline comparison</text>
+<text x="336" y="1010.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Top 8 by 5-fold group CV R²</text>
+<text x="336" y="1027.0" text-anchor="start" dominant-baseline="central" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="400" fill="#5F5E5A">run_baseline_comparison()</text>
+<text x="336" y="1049.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Tune best model</text>
+<text x="336" y="1066.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">30 Optuna trials, 3-fold group CV</text>
+<text x="336" y="1083.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">80,000-record subsample</text>
+<text x="336" y="1100.5" text-anchor="start" dominant-baseline="central" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="400" fill="#5F5E5A">tune_rf_optuna()</text>
+<text x="336" y="1123.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Train ML model</text>
+<text x="336" y="1140.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Refit on full training set</text>
+<text x="336" y="1157.0" text-anchor="start" dominant-baseline="central" font-family="Menlo, Consolas, 'Courier New', monospace" font-size="12" font-weight="400" fill="#5F5E5A">train_ml_model()</text>
+<text x="336" y="1186.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Validation</text>
+<text x="336" y="1203.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Held-out animals (20%)</text>
+<text x="336" y="1236.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Metrics</text>
+<text x="336" y="1253.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">R², RMSE, MAE, RMSLE, MAPE</text>
+<text x="336" y="1282.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Permutation importance</text>
+<text x="336" y="1299.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">10,000 held-out records</text>
+<text x="336" y="1337.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Prediction error</text>
+<text x="336" y="1374.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">SHAP</text>
+<text x="336" y="1391.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">2,000 held-out records</text>
+<text x="336" y="1420.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Refit on train + validation</text>
+<text x="336" y="1437.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">Final model for deployment</text>
+<text x="336" y="1475.0" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Deploy model</text>
+<text x="336" y="1512.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">Log experiments and artifacts</text>
+<text x="336" y="1529.5" text-anchor="start" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="400" fill="#5F5E5A">MLflow</text>
+<text x="304" y="230" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">2. Data preprocessing</text>
+<text x="304" y="1107" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">5. Model evaluation</text>
+<text x="304" y="1337" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">6. Model interpretation</text>
+<text x="304" y="1452" text-anchor="end" dominant-baseline="central" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="500" fill="#2C2C2A">7. Finalize model</text>
+</svg>
